@@ -87,7 +87,7 @@ Export checks that the review and proof refer to the same scene, that a full sou
 
 ## Run the direct benchmark
 
-The direct evaluator takes a local authoring board and its associated public packets and scoring receipts. The commands below use the original study's board at `work_dirs/runs/final-200/board.json`. The [board prerequisites](#retained-benchmark-artifacts) describe which files need to be supplied. Preparation copies the public packet bytes, verifies their hashes and records the request protocol. Run each model condition from the same copy, then lock and score the responses.
+The direct evaluator takes a local board and its associated public packets and scoring receipts. Create a board from the [Hugging Face v1.1 release](../../README.md#prepare-an-evaluation-from-hugging-face) or supply the [original study's board](#retained-benchmark-artifacts). Set `BOARD` to its `board.json`. Preparation copies the public packet bytes, verifies their hashes and records the request protocol. Run each model condition from the same copy, then lock and score the responses.
 
 ```bash
 RUN=work_dirs/runs/direct-boxed
@@ -109,7 +109,7 @@ For harness runs with local tools, use the [Cursor evaluator](cursor-evaluation.
 
 The original study used a local board at `work_dirs/runs/final-200/board.json` and restored missing public packets from an internal backup. Supply a board with its item manifests, ordered PNGs, and scoring receipts before running `prepare`. The evaluator verifies the manifests and image hashes during preparation.
 
-For the public release, load the [Hugging Face v1.1 test split](../../README.md#load-the-frozen-test-split) and use the separate answer key for scoring. The built-in `prepare` commands take the authoring board format. Using the Hugging Face rows with these commands requires an adapter.
+The [Hugging Face v1.1 adapter](../../README.md#prepare-an-evaluation-from-hugging-face) builds a board for the same `prepare` commands from the released images, item manifests, and proof receipts. Keep the board and its private scoring receipts available when scoring the run.
 
 The direct vLLM and Responses backends live under `spatial_benchmark/evaluation/direct/`. The Cursor, Codex, and OpenCode adapters live under `spatial_benchmark/evaluation/harness/` and share the offline Python sandbox and boxed scorer. All backends share public item loading and the question prompt. Optional offline perception lives under `spatial_benchmark/evaluation/tools/`.
 
