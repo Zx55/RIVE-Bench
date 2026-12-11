@@ -1,0 +1,37 @@
+{
+  "units": "mm",
+  "sign": {
+    "vertices": [[0, 0], [1400, 0], [1400, 810], [1210, 1000], [0, 1000]],
+    "thickness": 40,
+    "pivots": [[120, 800], [1280, 800]],
+    "shell_center": [700, 500],
+    "shell_kg": 2,
+    "ballast_kg": 6,
+    "ballast_width_depth": [300, 100],
+    "ballast_density_kg_m3": 7850,
+    "center": [450, 470]
+  },
+  "tray": {
+    "width": 1600,
+    "depth": 1200,
+    "socket_rows": [260, 940],
+    "rail_endpoints_y": [140, 1060],
+    "bases": [300, 630, 880, 950, 1170, 1330],
+    "options": {"A": [3, 5], "B": [1, 3], "C": [4, 6], "D": [2, 4]},
+    "position": {"origin": [1500, 1100], "direction": -1},
+    "turned_position": {"origin": [100, 100], "direction": 1},
+    "fixture_marks": [[-44, 174], [1644, 174]]
+  },
+  "uncertainty": {
+    "line_1_residual": 20,
+    "line_2_y_residual": 18,
+    "placement_x": 12,
+    "rail_x": 12
+  },
+  "alternate": {
+    "1": {"center": [760, "49240/83"]},
+    "2": {"center": [720, 200]},
+    "3": {"position": "turned_position"},
+    "4": {"bases": [380, 750, 1130, 1200, 1350, 1460]}
+  }
+}

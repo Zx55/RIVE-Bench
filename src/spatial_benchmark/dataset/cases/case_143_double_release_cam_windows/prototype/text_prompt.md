@@ -1,0 +1,5 @@
+# 202 · Two release windows
+
+**Question.** In which setups is the release free on exactly two separate occasions before the handle stops? **Choices.** Setup A through D.
+
+A follower rises and falls on a fitted triangular cam. All endpoints use a common drive scale, with h(t)=min(t,24−t) before the hard stop. A moving shield uncovers each collar only on its open interval. The collar is free precisely inside its height band and its shutter interval. A has height (4,8) and t=(2,22), B (4,14) and (0,22), C (8,10) and (12,22), D (6,10) and (4,22). At stop 22 the key is **AD**. With stop 15 the key is **D**. For B, the rising and falling ranges are connected across the visible cam peak. C's rising window is occluded by the shield. Source views show mounted cam and common follower, four registered window bands, then the physical keyed stop. An unused single-slope tool has an incompatible mounting notch. Lean checks exact open-interval intersections and merges across the peak only if peak is admitted; the closest retained private window is a full pitch. Types event_timing and fit_clearance. Reasoning continuous_motion, event_windows, coupled_motion.

@@ -1,0 +1,7 @@
+# Prototype and native review
+
+The question uses one court with four open approaches. The visual prototype narrowed the two close photographs until each showed a single colored pot with the bow. A continuous hedge and repeated rear paving remove alternate location cues. The rear angle has two conspicuous braces, visible bench seating beyond the trellis, and a lower red maintenance tag with a separate attachment. The bow sits behind an opaque roof from the courtyard overview. The final CPU Cycles render adds a planted hedge, trees, verge, bicycle rings, a litter bin, and fallen leaves outside the approach geometry.
+
+The minimum eligible packet is views 1, 3, and 4. Removal of view 1 admits the west-inner opening with answer AB. Removal of view 4 admits the westmost opening with answer ABC. Removal of view 3 admits the courtyard with the west bed absent and answer ABD. Each retained RGB was compared with the corresponding native render, including the supplementary view. The photographed color observations, projected coordinate envelopes, analytic route comparisons, source consistency witnesses, and ground-plan options were verified independently of the assessment model's response.
+
+The local authoring receipts are under `work_dirs/runs/benchmark-100/final-expansion/candidate-072/`. The final rendering is in `render-final`, the selected originals and native pixel coordinates are in `selected-final`, the certificate is in `checked-final-v2`, and the image comparisons are in `native-omission-audit.json`. The public candidate is `release/072`.

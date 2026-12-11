@@ -1,0 +1,137 @@
+{
+  "units": "metres",
+  "frame": {
+    "inspection_side": "negative y",
+    "left_portal": "negative x, teal",
+    "right_portal": "positive x, ochre",
+    "deck_end": 0.83,
+    "deck_half_width": 0.62,
+    "deck_mid_height": 1.37,
+    "deck_end_height_difference": 0.28,
+    "divider_height": 0.095,
+    "drop_ball_diameter": 0.035,
+    "feeder_center": [
+      0.0,
+      0.0,
+      2.04
+    ],
+    "feeder_half_width": 0.63,
+    "tip_centers": {
+      "near_left": [
+        -0.89,
+        -0.315
+      ],
+      "near_right": [
+        0.89,
+        -0.315
+      ],
+      "far_left": [
+        -0.89,
+        0.315
+      ],
+      "far_right": [
+        0.89,
+        0.315
+      ]
+    }
+  },
+  "nominal": {
+    "sleeve_u": 0.3,
+    "sleeve_v": 0.29,
+    "feeder_quarter_turns": 1,
+    "low_end_sign": 1,
+    "collector_quarter_turns": 0
+  },
+  "base_cup_labels": {
+    "far_left": "A",
+    "near_right": "B",
+    "far_right": "C",
+    "near_left": "D"
+  },
+  "omissions": {
+    "1": {
+      "sleeve_u": -0.3
+    },
+    "2": {
+      "feeder_quarter_turns": 3
+    },
+    "3": {
+      "low_end_sign": -1
+    },
+    "4": {
+      "collector_quarter_turns": 2
+    }
+  },
+  "cameras": [
+    {
+      "eye": [
+        1.58,
+        -2.2,
+        3.55
+      ],
+      "target": [
+        0.02,
+        0,
+        1.43
+      ],
+      "focal_px": 1220
+    },
+    {
+      "eye": [
+        -0.27,
+        -2.15,
+        4.61
+      ],
+      "target": [
+        0.0,
+        0.13,
+        2.06
+      ],
+      "focal_px": 1290,
+      "crop_x0_y0_x1_y1": [
+        0,
+        0,
+        1280,
+        690
+      ]
+    },
+    {
+      "eye": [
+        0.015,
+        -3.46,
+        2.25
+      ],
+      "target": [
+        0,
+        0.0,
+        1.465
+      ],
+      "focal_px": 1240,
+      "crop_x0_y0_x1_y1": [
+        0,
+        245,
+        1280,
+        642
+      ]
+    },
+    {
+      "eye": [
+        0.04,
+        -2.98,
+        0.84
+      ],
+      "target": [
+        0.02,
+        0.02,
+        0.455
+      ],
+      "focal_px": 1180,
+      "crop_x0_y0_x1_y1": [
+        0,
+        162,
+        1280,
+        690
+      ]
+    }
+  ]
+}

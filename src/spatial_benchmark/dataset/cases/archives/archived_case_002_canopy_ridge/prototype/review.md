@@ -1,0 +1,9 @@
+# Case 009 prototype review
+
+The CPU prototype tested the natural blocker before extending the layout to Blender. The garden-centre sign and rear plant benches give the marquee and surrounding bay a plausible use. The two exterior camera positions keep the ridge and entire opposite face behind the fixed opaque marquee. The visible roof pieces remain long enough to measure the separate slopes. The exposed metal supports connect the transverse roof frame to the common paving.
+
+The Blender greybox established silhouette and clearance geometry. The dressed pass adds timber courses, procedural paving and roofing finishes, nursery tables, and an optional set of outlying soil bags and crates. A matched dressed pass without the optional props checks the registered cue neighborhoods. The answer-changing controls use the same camera poses and appearance. They keep roof-related secondary rays out of the lighting model to avoid shadows or reflections that would disclose the hidden pitch.
+
+The source model assumes rectilinear uncropped centered images with square pixels and one front rake section aligned to the witnessed paving seam, with a 9 mm allowance along the depth axis for the visible rake lip. The roof and floor evidence jointly support the two primary-camera readings. Lean checks all four option verdicts in the exact scene and in the admitted source model. Independent freeze review uses the original PNGs in the selected order.
+
+The final pad half-width is 0.65 m for all four candidates, with 0.20 m between pad footprints. Ridge bounds come from the paired rake profiles before the pad-edge comparison. The dressed frames preserve all labels and four measured edges per pad. The nearest entry pier masks just the far outer corner of the nearest outside pad in each photograph, and the complementary photograph supplies that corner.

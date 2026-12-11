@@ -1,0 +1,7 @@
+# Displacement test authoring plan
+
+A garden workshop uses a straight-walled water tank to test one sealed planter footing stone. Five camera roles jointly recover one hidden dimension. The stone is absent in the plan, only its displacement is measured in two fixed level-window exposures, and its perpendicular span is unavailable in a square-on front view. Use the recovered span to choose the nearest of four separately installed socket centers at a placement board with a fence.
+
+The empty tank plan exposes both interior extents against numbered gauges. The settled view follows full immersion with the stone bottom on the tank floor. No other object enters the water. The camera sees the wet/dry transition through flush glazing in the front wall, so a connected side gauge adds no extra reservoir. Record compatible whole worlds that alter the tank depth, initial level, final level, front-face area, or the socket letters individually.
+
+The provisional target is medium. Query complexity 3 reflects the volume difference, measured cross section, hidden span, and subsequent nearest-center comparison. Review the two-zone fixture transfer and its layout score against the pilot rubric when assigning final tiers. The diagram and reduced RGB proxies stay private. In native imagery, check that rulers resolve both edges, the waterline is a material boundary, the chosen stone stays submerged and physically fits, and native interventions preserve retained measurements.

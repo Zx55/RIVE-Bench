@@ -1,0 +1,23 @@
+{
+  "rollers": {
+    "striped": {"y": -0.38, "z": 2.19, "fabric_side": 1, "code": "paired"},
+    "plain": {"y": 0.31, "z": 2.40, "fabric_side": -1, "code": "wide"}
+  },
+  "box": {"front_x": 0.612, "back_x": 0.655},
+  "roller_x": [-1.05, 0.502],
+  "drive_x": 0.76,
+  "drive_radius": 0.115,
+  "fabric_radius": 0.150,
+  "pulled_leg": -1,
+  "lower_axle": 0.71,
+  "grip_z": 0.990,
+  "lower_crimp_z": 1.220,
+  "upper_crimp_z": 1.673,
+  "worlds": {
+    "base": {"marked": "striped", "swap_codes": false, "swap_wrap": null},
+    "different_mark": {"marked": "plain", "swap_codes": false, "swap_wrap": null},
+    "swap_codes": {"marked": "plain", "swap_codes": true, "swap_wrap": null},
+    "swap_wrap": {"marked": "striped", "swap_codes": false, "swap_wrap": "striped"},
+    "plain_up": {"marked": "plain", "swap_codes": false, "swap_wrap": "plain"}
+  }
+}

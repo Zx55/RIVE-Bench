@@ -1,0 +1,23 @@
+{
+  "units": "mm",
+  "wall": {"x": [-1250, 10650], "y": [-210, 210], "z": [0, 3260]},
+  "piers": {"centers": [0, 1100, 3800, 5550, 9100], "width": 320, "y": [-345, 345], "z": [0, 3060]},
+  "gauge": {"x": 2000, "railHeight": 1370, "radius": 112},
+  "receivers": {
+    "blue": {"x": 1620, "rgb": [58, 117, 174]},
+    "green": {"x": 3180, "rgb": [60, 126, 95]},
+    "red": {"x": 4230, "rgb": [161, 75, 62]},
+    "yellow": {"x": 5040, "rgb": [209, 164, 61]}
+  },
+  "receiverHalfWidth": 146,
+  "views": {
+    "image-1": {"eye": [2700, -6310, 1660], "look": [2700, -210, 1580], "focalPx": 1120},
+    "image-2": {"eye": [5150, 8180, 1670], "look": [5150, 210, 1580], "focalPx": 1120}
+  },
+  "controls": {
+    "omit-1": {"gauge": 4270},
+    "omit-2": {"blue": 1455, "green": 1995},
+    "same-bay-flip": {"gauge": 3100}
+  },
+  "optionOrder": ["red", "blue", "yellow", "green"]
+}

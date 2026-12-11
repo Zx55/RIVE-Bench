@@ -1,0 +1,7 @@
+# Gravity test stand · Authoring prototype
+
+A workshop has a service bench and a gravity test stand. The open feeder provides a signed local sleeve constraint at the prep bench. A yellow chassis handle registers this same local axis when the feeder is covered atop the test stand. The stand is centered above two continuous guide lanes, and the lower end of each lane feeds its own taper and indexed receiver. The public outcome is the lettered cup that catches a ball released through the hidden sleeve.
+
+The four planned views isolate the open placement, docked orientation, guide slope, and collector arrangement. The fixed teal and ochre rails and uprights register the front and the two ends across the later three views. A shifted sleeve mount or a half-turn of the covered feeder changes the entry lane. A reversed incline changes the run at fixed entry lane. A reversal of the removable carrier changes the cup under a fixed outlet.
+
+The single-choice item targets medium difficulty. Layout score 2 applies to the prep-to-test movement with the rigid visible handle as register. Query score 3 applies to the independent signed offset, rigid transfer, guide slope sign and cup registration. The minimum proposed packet has four originals. The guide incline, collector positions and initially competing sleeve mounts belong to task geometry. The independent workshop props sit clear of the fixture and preserve the cue sightlines.

@@ -1,0 +1,102 @@
+{
+  "case_id": "beacon_phase_exhibit",
+  "drive": {
+    "start_deg": 337,
+    "sweep_deg": 90,
+    "red_direction": -1,
+    "test_jog_deg": 25
+  },
+  "dials": {
+    "A": {
+      "x": -6.8,
+      "cream_deg": 38,
+      "red_deg": 288,
+      "cream_rate": 1
+    },
+    "B": {
+      "x": -3.8,
+      "cream_deg": 304,
+      "red_deg": 54,
+      "cream_rate": 1
+    },
+    "C": {
+      "x": 4.12,
+      "cream_deg": 139,
+      "red_deg": 11,
+      "cream_rate": -2
+    },
+    "D": {
+      "x": 7.12,
+      "cream_deg": 237,
+      "red_deg": 290,
+      "cream_rate": -2
+    }
+  },
+  "cameras": [
+    {
+      "eye": [
+        -1.78,
+        -3.85,
+        2.13
+      ],
+      "aim": [
+        -1.27,
+        -0.12,
+        1.69
+      ],
+      "focal_width": 0.82
+    },
+    {
+      "eye": [
+        -5.65,
+        -5.1,
+        2.43
+      ],
+      "aim": [
+        -5.77,
+        -0.11,
+        1.78
+      ],
+      "focal_width": 1.24
+    },
+    {
+      "eye": [
+        5.35,
+        -5.52,
+        2.48
+      ],
+      "aim": [
+        5.14,
+        -0.11,
+        1.78
+      ],
+      "focal_width": 1.14
+    },
+    {
+      "eye": [
+        1.26,
+        -4.02,
+        2.22
+      ],
+      "aim": [
+        1.18,
+        -0.17,
+        1.91
+      ],
+      "focal_width": 0.62
+    },
+    {
+      "eye": [
+        11.2,
+        -4.07,
+        2.48
+      ],
+      "aim": [
+        10.14,
+        -0.04,
+        1.79
+      ],
+      "focal_width": 0.7
+    }
+  ]
+}

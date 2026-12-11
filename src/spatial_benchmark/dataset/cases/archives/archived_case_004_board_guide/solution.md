@@ -1,0 +1,9 @@
+# Serving-board alignment guide
+
+The left close-up shows that the teal board's top edge continues across the walnut edge. The other photograph shows the pale board's top edge ending at the walnut edge. Viewed from the customer side throughout, the nearer face owns each continuing edge. The boards sit parallel in three distinct grooves, so teal is nearest, walnut is in the middle, and pale beech is farthest. The fixed lip below the boards prevents either crop from directly exposing the seating.
+
+With the boards removed, count grooves from the marked customer edge in Image 3. Draw a line from the large brass pin to the dimple in the middle groove. The line approaches one side of the guide inside opening D and leaves the opposite side inside the same opening. The whole segment within the guide stays in this straight opening. It misses the intervals of A, B and C at at least one face.
+
+The question combines occlusion order and plan intersection. The photo scale is incidental to the geometry. A pin-to-dimple trace can be estimated directly, without recovering metric lengths. The Lean source theorem conditions on the calibrated bounded contour and overhead observations, the public fixed rack and collinear grooves, and the straight rectangular guide channels. The native witnesses include real parallel boards and both faces of the guide material. Label identities were read from the lettering next to the openings.
+
+Every source role has a matched physical completion with a different answer when that role is absent. Exchange teal and walnut to obtain B after withholding Image 1. Exchange walnut and beech to obtain A after withholding Image 2. Translate only the bare-phase guide deeper to obtain C after withholding Image 3. These examples establish the minimum within the reviewed camera pool and scene model.

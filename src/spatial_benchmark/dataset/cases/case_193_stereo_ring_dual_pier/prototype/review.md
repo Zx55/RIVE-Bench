@@ -1,0 +1,5 @@
+# Two independent native sightings
+
+The near-door plan registers both pier bases, the four lower camera positions, square survey spacing, both wall faces and the actual open gap. It stops before the nearest completion. The elevated images use actual perspective rays to the same suspended annulus. Two separate hidden ring possibilities preserve one complete elevated projection each. The centers, visible ring widths and supporting ribbons scale about the retained camera, the stationary foreground rulers and background keep the same layout, and the upper suspension head falls outside the crop. The taller cameras can see over the opaque panel in each state. The lower prospective eyes are at the ring-center height and therefore remain below the panel cap.
+
+For every lower eye, the finite mid-wall segment stays within the gap exactly when both affine endpoint rays clear the jambs. The verifier propagates three independent pixels of uncertainty on each source measurement. The different right-only completion is bound to its own checked RGB images and is included in the Lean run with an independent A–D certificate.

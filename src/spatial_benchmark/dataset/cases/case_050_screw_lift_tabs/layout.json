@@ -1,0 +1,36 @@
+{
+  "package": "case_050_screw_lift_tabs",
+  "units": "metres and degrees",
+  "world_frame": "Above the collar, azimuth increases counterclockwise. Turn angle increases from the parked arm in the indicated rising direction.",
+  "shaft_outer_radius": 0.142,
+  "root_radius": 0.116,
+  "thread_pitch_m": 0.072,
+  "end_starts_azimuths_deg": [21, 141, 261],
+  "rising_turn_sign": -1,
+  "parked_arm_bearing_deg": 68,
+  "stroke_deg": 180,
+  "roller_swing_radius_m": 0.52,
+  "roller_radius_m": 0.012,
+  "tabs": {
+    "A": {"clockwise_center_deg": 34, "halfspan_deg": 8, "radius": [0.496, 0.551], "height": [0.004, 0.037]},
+    "B": {"clockwise_center_deg": 121, "halfspan_deg": 7, "radius": [0.495, 0.552], "height": [0.010, 0.035]},
+    "C": {"clockwise_center_deg": 153, "halfspan_deg": 8, "radius": [0.495, 0.555], "height": [0.074, 0.117]},
+    "D": {"clockwise_center_deg": -122, "halfspan_deg": 9, "radius": [0.492, 0.551], "height": [0.053, 0.095]}
+  },
+  "prototype_uncertainty": {
+    "thread_pitch_m": 0.0025,
+    "tab_center_deg": 2,
+    "tab_halfspan_deg": 1,
+    "height_edge_m": 0.0025,
+    "zero_height_m": 0.002,
+    "roller_r_m": 0.001,
+    "roller_arm_radius_m": 0.002
+  },
+  "controls": {
+    "omit_1": {"role": 1, "pitch_m": 0.032, "expected": "AB"},
+    "omit_2": {"role": 2, "starts_deg": [21], "expected": "AB"},
+    "omit_3": {"role": 3, "turn_sign": 1, "expected": "D"},
+    "omit_4": {"role": 4, "tab_height": ["B", [0.052, 0.085]], "expected": "ABC"},
+    "omit_5": {"role": 5, "tab_height": ["C", [0.142, 0.173]], "expected": "A"}
+  }
+}

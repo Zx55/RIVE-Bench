@@ -1,0 +1,7 @@
+# Source review · Transfer drum and overhead sector
+
+The fitted beam is anchored to the nonrotating frame and spans the full carried annulus. It sits strictly between detents with a half-span below 0.18 detent. Carried hardware has half-span at most 0.10 detent and stays more than 0.22 detent clear when resting at either adjacent endpoint. Thus a clockwise move crosses the beam only when the associated inter-detent sector is actually traversed. The moving and fixed heights share the same datum.
+
+Omitting the beam admits B alongside A. Moving the beam past detent 3 gives B. A change only to its final lintel can reject A on an otherwise clear approach. The retained latch and destination tests independently reject D and C respectively, while all estimates have positive clearance margins at their relevant gates.
+
+Public and private dressed worlds independently replay all four option theorems. Changing the beam alone keeps the other five displayed views pixel-identical. Under the original measurements with independent ±3 px errors, A clears its final lintel by at least 2.706 units. B would clear its final lintel by at least 2.729 units, but is at least 2.790 units too high for the fixed beam it crosses. In the moved-beam control A has at least 2.805 units of interference and B clears the final lintel. Public and second export match bit-for-bit. Original-image review (`work_dirs/runs/benchmark-goal-hard-r3/240/visual-review.jpg`) · Measured bounds (`work_dirs/runs/benchmark-goal-hard-r3/240/measurement-margin.json`)

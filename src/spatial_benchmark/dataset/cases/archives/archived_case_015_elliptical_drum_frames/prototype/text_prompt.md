@@ -1,0 +1,9 @@
+# Oval drum through a keyed frame
+
+**Question.** Which frames can the elliptical drum pass through without rotating or touching a side? Each frame remains in its shown orientation. The rails and installation keys lie exactly along grid axes or diagonals. Select all that apply. One or more may be correct.
+
+**Options and intent.** Four frames. Base BD. The drum is treated as an elliptical horizontal cross-section. From the three level equally scaled profile bays the object half-widths along X, Y and +45 degrees are about 2.70, 1.98 and 2.92. The angled views are visible in the first station arrangement photograph. For an ellipse the squared support lengths in +45 and −45 sum to the X and Y squared lengths. Hence negative diagonal support is about 1.64. A near-axis opening (half extents 2.55, 2.35) fails X. B near-axis (2.9, 2.15) clears. C positive diagonal (2.7,1.9) fails its long extent. D negative diagonal (1.82,3.15) clears. Reversing the handedness of the diagonal produces the tempting inverse judgment C and not D.
+
+**Views.** First photo shows the three backlit survey station axes and common datum, without an overhead look at drum outline. Each station view shows one silhouette width against the visible reference pitch. The frame inventory provides four apertures' dimensions and common key; the installed strip survey provides their orientations. Extra image of a different spare shell carries its own tag. Native setup will render the physically sized cylinder on each fixed viewing line. Measured RGB silhouettes and visible frame edges produce the support intervals without declaring dimensions in text. The known ellipse shape connects three independent widths to a distinct fourth support direction.
+
+**Structural plan.** Calm visible scale but a coupled conic inference plus cross-frame fit. One fit excludes only because of the diagonal. Source proof uses bounds on squared support quantities, so it requires square-root-free sign checks.

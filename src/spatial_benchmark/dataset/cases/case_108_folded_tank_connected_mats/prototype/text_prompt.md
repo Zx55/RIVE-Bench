@@ -1,0 +1,5 @@
+# Connected wet and dry regions on folded floors
+
+The feed bed has an X–Z fold at X=6 and the spill bed at X=21. Their valley bottoms are at Z=3 when Y=0. Both rise by 3 per six horizontal X ticks away from the crease and by 6 per twelve Y ticks. One initially dry feed bed reaches its connected standpipe overflow, as indicated by the physical tube leading from the live feed through the manifold. Its lip is 6 in the public base and 10 in the private control. A side notch in the common dividing wall has sill 8. The spill bed joins the free water surface only after the feed reaches that sill. The upper and lower lines cross without forming a fluid junction.
+
+The mats have plan intervals A=(3,9,4,7), B=(0,3,0,12), C=(15,25,2,5), D=(15,25,8,12). Each tuple gives lower/upper X and lower/upper Y. Find strict floor extrema at relevant corners and the interior crease where present. Those extrema put positive regions on both sides of the connected level for AB. Choosing the unconnected overflow gives BD, flooding both beds at the low level gives ABC, and looking only at mat corners gives B. The captured deck stays dry to avoid disclosing the outcome.

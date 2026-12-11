@@ -1,0 +1,52 @@
+{
+  "unit": "centipitch",
+  "pitch_mm": 120,
+  "plate": {
+    "x": -210,
+    "half_width": 85,
+    "half_height": 120,
+    "eye_x": -165,
+    "eye_above_center": 150,
+    "lug_half_width": 14,
+    "center_travel_limits": [-215, 1080],
+    "depth_plane": 0
+  },
+  "bank": {
+    "depth_plane": -75,
+    "hole_radius": 12,
+    "locations": [
+      {"color": "Orange", "z": 400},
+      {"color": "Green", "z": 600},
+      {"color": "Blue", "z": 800},
+      {"color": "Red", "z": 1000}
+    ]
+  },
+  "cord": {
+    "fixed_pulley": [-120, 1600],
+    "return_clamp": [100, 1555],
+    "pulley_radius": 45,
+    "service_slide": 800,
+    "rail_detents": [400, 500, 600, 700, 800, 900, 1000, 1100, 1200]
+  },
+  "cage_datum": {
+    "x": -75,
+    "index_bolts": [[-11, 220], [19, 249]],
+    "peephole_span": [-345, 200],
+    "floor": -400
+  },
+  "views": [
+    {"label": "Cord route at service position", "stage": 0, "box": [-245, 960, 1472, 1740], "size": [1500, 350]},
+    {"label": "Slide at first stop", "stage": 0, "box": [430, 1294, 954, 1500], "size": [980, 620]},
+    {"label": "Plate at first stop", "stage": 0, "box": [-652, 318, -400, 270], "size": [970, 670]},
+    {"label": "Keeper bank at first stop", "stage": 0, "box": [-540, 260, 188, 1308], "size": [720, 1008]},
+    {"label": "Slide at second stop", "stage": 1, "box": [430, 1294, 954, 1500], "size": [980, 620]}
+  ],
+  "base": {"runs": 2, "slide_start": 600, "slide_stop": 1000, "plate_start": 0, "bank_shift": 0},
+  "controls": [
+    {"withheld": 1, "runs": 1},
+    {"withheld": 2, "slide_start": 700},
+    {"withheld": 3, "plate_start": -200},
+    {"withheld": 4, "bank_shift": 200},
+    {"withheld": 5, "slide_stop": 1100}
+  ]
+}

@@ -1,0 +1,13 @@
+# Author review of the production originals
+
+The final five CPU Cycles photographs show the two pale mineral bands, their true surrounding steel faces and flanges, the matching keys and brass eye bores, the flush floor inlays with separate floor-tray keys, and all four hanger heights. The pale mineral residue is one material region of each liner mesh. Its irregular upper border samples the same old still-water plane on both panels. The historical plane remains above the cavity floor and below its rim at every point over the basin. The shortest source-based answer is A, C and D.
+
+Images 3 and 5 show the long divisions of a metre rule at the full camera scale. The survey stand's thin pale line is on the top face shared with the ruler zero and the resting bases. The farther brass opening on each arm is the plumb origin. The visible plate, arm and dark foot are different physical parts. The short C hanger and tall D hanger have disjoint passing height ranges under a shared-height shortcut. Treating the current vat plane as level gives B alone.
+
+The native color and intensity masks sample the two mineral bands at five stations per section, the four survey caps, the asymmetric colored keys, centered brass eyes, both ruler endpoints, and all four edges of each inlay. Orthographic chart uncertainty includes outward-rounded independent ±2 and ±3 pixel regions. The source proof uses both registered signed slopes, separately measured eye heights, and the rectangle bands. It proves four per-option conclusions for all compatible rational variables and shows a physically realizable witness. The exact scene includes a separate proof of a level historic water plane over every point of the basin between floor and rim.
+
+The rendered scene uses actual telescoping posts on magnetic bases, arm solids and open eye holes. The whole source-enclosed plumb paths remain in the basin and clear the solid hardware. The interval clearance uses the whole horizontal footprint of competing hardware throughout the cast. The historical attitude and modern hanger measurements are separate observations.
+
+Four counterworlds retain every other decoded source pixel. The shorter D counterworld retains the complete measured overhead evidence and its exact derived intervals. Its retained overhead photo differs by one channel count at 26 pixels under physically axial lighting, orthographic projection and CPU sampling. Raw per-capture hashes are archived. The solver PNGs remove nonvisual encoder metadata and preserve the exact compressed image payloads.
+
+Independent parent review read all five native originals and checked the matched decoded images. The package's release profile is bound to the exact original-only manifest.

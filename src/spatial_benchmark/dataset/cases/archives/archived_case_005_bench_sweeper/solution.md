@@ -1,0 +1,7 @@
+# Source-only solution
+
+**C, Bin C.** In Image 2 match the bronze shoe and its paired screws to the same part in Image 1. The shape and spacing of the fixed ends of the guide identify the chart orientation and scale. In Image 2 the brown scraping edge lies to the right of the shoe, from about x = 669 to 744 in the original RGB. The midpoint of the two moving screws is at x ≈ 523, so the two visible edge endpoints sit about 146 px and 221 px to its right.
+
+In Image 1 the shoe has moved to x ≈ 693. Keeping the same rigid offsets brings the two edge ends to about x = 839 and 914. The exposed ends of Bin C put its sidewalls near x = 795 and 965, and its back and front rim positions bracket the edge at y ≈ 488. The whole straight edge lies over the open C mouth below the cover. A different bin spans the exposed shoe's x-position, so directly tracing the first segment down to that bin would omit the concealed lateral offset.
+
+Independent ±5 px marker allowances include uncertainty in orientation, scale, shoe positions, blade endpoints and mouth boundaries. They leave 16.28 px of guaranteed base clearance from the nearest C wall, equivalent to 11.98 mm at the native width. A projection margin remains at ±6 px. The checked 3D scene places the cutting edge 19 mm above the tray rims and seats the assembly below the opaque cover. The proof uses the full projected segment and checks four separate verdicts. The matched omissions preserve the other decoded photo exactly and each supports a different answer.

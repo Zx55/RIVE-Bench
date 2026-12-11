@@ -1,0 +1,7 @@
+# Source-only solution
+
+The wood table in Image 1 has three complete wet rings from the stand. Image 2 provides the matching three foot centers and the separately mounted brass hanging eye. Use the short, medium and long edges of each scalene triangle to identify corresponding foot centers. The triangles wind in opposite directions under this correspondence, as expected when the stand is turned over. The corresponding point for the brass eye falls below the center of the footprints and to the right in Image 1.
+
+Compare the inferred point against the centers of all four photographed pots. The eye's former position is closest to the blue pot, option B. With independent ±8 px boxes around the source centers, the blue-pot distance has upper bound 371.49 px in the tabletop chart. The terracotta, cream and sage-green lower bounds are respectively 461.32 px, 457.11 px and 600.56 px. Only a shared planar scale is needed to compare the distances. The single nearest visible foot rule would return a different pot.
+
+The stand's old placement is undetermined when Image 1 is omitted. A half-turned old placement has an identical underside image and makes the sage-green pot nearest. The eye position on the underside is undetermined when Image 2 is omitted. Mounting it over the other crosspiece has an identical tabletop image and makes the cream pot nearest. These controls establish the two-image minimum within the reviewed native source pool.

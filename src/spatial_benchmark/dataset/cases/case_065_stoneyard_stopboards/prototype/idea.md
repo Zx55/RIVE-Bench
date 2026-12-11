@@ -1,0 +1,5 @@
+# Candidate 026 · Stoneyard basin stop-boards
+
+A mason's yard tests the repaired stone basin walls before commissioning a rainwater garden. A constant-head supply feeds one basin through a selected intake branch. The photos show the two feed choices, west and east weirs, the supply gauge, and a normally covered reversible crossover gallery. A blue collecting bay and a rust-red test floor identify the two spaces of interest. Four individual stop-boards can seal the labeled throats.
+
+The hidden state consists of the selected source and the separate low connections. The final question tests four single physical interventions. A successful board separates the red floor from the active supply while preserving a supply path to the blue bay. Two alternate open passages defeat the apparent straight chain of boards. The board nearest the red floor can also fail in a physically usable second crossover seating. The query differs from the terraced rainwater court's identification of communicating vessels and known water surfaces, the rain-garden spillway's steepest direction, and the transom grille's fixed overlay connectivity.

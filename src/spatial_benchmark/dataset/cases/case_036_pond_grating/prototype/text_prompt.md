@@ -1,0 +1,7 @@
+# 037 · Pond inspection grating
+
+A facilities worker wants to know which of four grating hatches will sit directly above a submerged yellow disk after translating the grating from its parked stop to its service stop. The flat pond is photographed from a calibrated oblique inspection viewer and separately from above with the floor behind a screen. A physical 3 m square of red floating-spar marks registers the views and measures the parallel viewer's foreshortening. A depth station and a stop-rail station independently show the water depth and grating travel.
+
+The camera axis slopes toward the signed Orange End. Refraction bends the incoming ray toward the normal. Recover the ray's water-surface entry from the yellow disk's image, infer the incident angle from the square, and advance by the observed depth times the underwater slope. Translate the physical parked hatch rectangles by the independently observed stop displacement and check strict containment of the recovered floor point.
+
+The private controls vary the optical projection, depth, rail travel, and photographed hatch layout one at a time. In the depth control, relocating the submerged target along its refracted ray preserves the target's retained apparent position. In the opening control, both physical boundaries and letter associations change under the same parked camera. All openings and the target are geometrically modeled and light transport is native in Blender. The original packet contains only the stated question, options and four captures.

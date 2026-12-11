@@ -1,0 +1,245 @@
+{
+  "package": "case_045_prism_cradle",
+  "units": "mm",
+  "coordinate_frame": "View from the receiver toward the prism bank, with x right from the brass double peg and y toward the red registration pin. Coordinates throughout use one handed top frame.",
+  "port_centers": {
+    "NW": [
+      -40,
+      40
+    ],
+    "NE": [
+      40,
+      40
+    ],
+    "SW": [
+      -40,
+      -40
+    ],
+    "SE": [
+      40,
+      -40
+    ]
+  },
+  "reference_input": [
+    125,
+    0
+  ],
+  "wedge_footprint": 52,
+  "wedge_center_thickness": 16,
+  "wedge_angle_degrees": 18.5,
+  "nominal_index": 1.515,
+  "card_height_above_glass_exit": 313.383744,
+  "nominal_shift": 56.568542494923804,
+  "shift_envelope": [
+    50,
+    63
+  ],
+  "active_port": "NW",
+  "banks": {
+    "amber": {
+      "NW": [
+        1,
+        -1
+      ],
+      "NE": [
+        -1,
+        -1
+      ],
+      "SW": [
+        1,
+        -1
+      ],
+      "SE": [
+        -1,
+        -1
+      ]
+    },
+    "teal": {
+      "NW": [
+        1,
+        -1
+      ],
+      "NE": [
+        -1,
+        1
+      ],
+      "SW": [
+        1,
+        1
+      ],
+      "SE": [
+        1,
+        1
+      ]
+    }
+  },
+  "registration_keys": {
+    "red": [
+      -99,
+      97
+    ],
+    "black": [
+      98,
+      -96
+    ]
+  },
+  "foot_triangles": {
+    "A": [
+      [
+        -76,
+        -79
+      ],
+      [
+        -76,
+        79
+      ],
+      [
+        71,
+        -3
+      ]
+    ],
+    "B": [
+      [
+        78,
+        -79
+      ],
+      [
+        78,
+        78
+      ],
+      [
+        -71,
+        3
+      ]
+    ],
+    "C": [
+      [
+        -78,
+        79
+      ],
+      [
+        79,
+        79
+      ],
+      [
+        0,
+        -73
+      ]
+    ],
+    "D": [
+      [
+        -78,
+        -78
+      ],
+      [
+        79,
+        -78
+      ],
+      [
+        4,
+        71
+      ]
+    ]
+  },
+  "omission_controls": {
+    "without_card_amber": {
+      "active_port": "SW",
+      "expected": [
+        "A",
+        "D"
+      ],
+      "changed": "card_amber"
+    },
+    "without_card_teal": {
+      "active_port": "NE",
+      "expected": [
+        "B",
+        "C"
+      ],
+      "changed": "card_teal"
+    },
+    "without_bank_amber": {
+      "active_port": "SW",
+      "expected": [
+        "A",
+        "D"
+      ],
+      "changed": "bank_amber",
+      "new_wedges": [
+        [
+          "amber",
+          "SW",
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          "amber",
+          "NW",
+          [
+            -1,
+            -1
+          ]
+        ]
+      ]
+    },
+    "without_bank_teal": {
+      "active_port": "NE",
+      "expected": [
+        "B",
+        "C"
+      ],
+      "changed": "bank_teal",
+      "new_wedges": [
+        [
+          "teal",
+          "NE",
+          [
+            -1,
+            -1
+          ]
+        ],
+        [
+          "teal",
+          "NW",
+          [
+            1,
+            1
+          ]
+        ]
+      ]
+    },
+    "without_cradles_ab": {
+      "active_port": "NW",
+      "changed": "cradles_ab",
+      "new_foot": [
+        "A",
+        2,
+        [
+          -40,
+          -3
+        ]
+      ],
+      "expected": [
+        "C"
+      ]
+    },
+    "without_cradles_cd": {
+      "active_port": "NW",
+      "changed": "cradles_cd",
+      "new_foot": [
+        "D",
+        2,
+        [
+          -66,
+          91
+        ]
+      ],
+      "expected": [
+        "A",
+        "D"
+      ]
+    }
+  }
+}

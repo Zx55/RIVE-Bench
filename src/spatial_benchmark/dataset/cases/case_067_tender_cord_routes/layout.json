@@ -1,0 +1,31 @@
+{
+  "package": "case_067_tender_cord_routes",
+  "board_mm": [-312, -270, 312, 260],
+  "post_centers_mm": {"left": [-141, 80], "right": [141, 80]},
+  "post_radius_mm": 20,
+  "cap_radius_mm": 32,
+  "cap_bottom_mm": 236,
+  "cord_radius_mm": 2.5,
+  "loop_radii_mm": {"inner": 62, "outer": 96},
+  "arc_gap_half_angle_deg": 27,
+  "mouth_y_mm": -48,
+  "guide_endpoints_mm": [[-266, -223, 15], [266, -223, 214]],
+  "ports": {
+    "LO": [1, 4],
+    "LI": [2, 3],
+    "RO": [5, 8],
+    "RI": [6, 7]
+  },
+  "routes": {
+    "A": ["LO+", "RO+", "LI-", "RI-"],
+    "B": ["LI+", "RO+", "RI-", "LO-"],
+    "C": ["LO+", "LI-", "RO+", "RI-"],
+    "D": ["LO+", "RI-", "LI-", "RO+"]
+  },
+  "controls": {
+    "omit_1": {"role": 1, "bypass": ["C", "RI"], "answer": "B"},
+    "omit_2": {"role": 2, "bypass": ["B", "RI"], "answer": "C"},
+    "omit_3": {"role": 3, "order": ["A", ["LO+", "RO+", "RI-", "LI-"]], "answer": "ABC"},
+    "omit_4": {"role": 4, "order": ["D", ["LO+", "RI-", "RO+", "LI-"]], "answer": "BCD"}
+  }
+}

@@ -1,0 +1,9 @@
+# Design and capture review
+
+The revised scene requires separate signed launch directions, two calibration families satisfied by the same medium, an independently assigned fill level, and two finite post-interface gates. The public BD result differs from both single-gate checks. The common rightward shallow offset shortcut gives C and the unrefracted shortcut gives B. The unused depth-8 sight tube remains physically plausible until the return connection is inspected.
+
+The shared horizontal register appears at the nozzle section and lower slot. The calibration panel shows both directions' run-to-drop magnitudes in air and liquid, leaving the solver to match the signed orientation from the four nozzle bodies. The nozzle section crops the outer slot. The low outer-slot view excludes the baffle. The connecting elbow is visible even though the opaque backing hides the target ray. The disconnected spare fixture neither duplicates the tank's slots nor shows a fitted union.
+
+The full order inserts the spare rack after the first source view. The minimal source packet uses four originals. Single-view changes to an aperture, calibration condition or gauge connection have explicit option consequences. Neither aperture alone gives the public answer.
+
+The dressed nozzle section was recaptured to expose both endpoint witnesses and improve separation at the intermediate gate. Native ±3 pixel ranges cover the observed launch coordinates, relative calibration slopes, fill boundary and gate openings. Propagating them through both finite-thickness gates leaves at least 1.75 ticks of decisive clearance in the public state and 0.69 tick in the gauge control. Only the fitted fill datum changes. The four held views have at least 99 percent identical pixels per image apart from minor render noise. One pixel in the nozzle image differs by more than four channel values. Independent Lean replay and repeat export reproduce the proof and release bytes.

@@ -1,0 +1,9 @@
+# Rain-garden spillway text prototype
+
+Design an ordinary terraced park with a steep rectangular stone spillway along the edge of a planted rain garden. The paved apron is a single uninterrupted plane. One axis runs toward a short orange trim at the east edge. The perpendicular axis runs toward a blue curb with four physical openings. Place a round brass disk on the first half of the paving and inlay four small differently colored studs at grout intersections shared by two overhead crops.
+
+Provide four photographs. The first two look straight at perpendicular faces with equal width and height scales. Each carries a demonstrably level inspection rail and two distinct pale round marks centered on the apron surface. Both profiles show the slope heading and their own colored boundary. The third photograph is directly overhead and locates the brass disk relative to the inlays. It ends well before the blue curb. The fourth comes from a physical upside-down overhead camera and shows the same inlays and four lettered openings. Its crop excludes the disk.
+
+The question asks for the first opening reached by the mathematical direction of greatest fall from the disk. The two visible profiles supply the signed components of a hidden horizontal direction. Its full continuous intersection with the apron boundary supplies the further spatial quantity. The public question fixes the photographic scale and idealized motion. It gives no dimensions, grades, prior answer or direction vector.
+
+Design a physically distinct alternate for each separately necessary source. Change the x grade, change the y grade, move the disk, and relocate the curb modules in four different worlds. Keep each retained camera pose and its photographed cues fixed. Confirm that the combined gradient and the stronger-axis-only shortcut lead to distinct options.

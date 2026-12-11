@@ -1,0 +1,117 @@
+{
+  "package": "case_064_specimen_hood",
+  "unit_mm": 0.5,
+  "width": 186,
+  "height": 116,
+  "low_z": 14,
+  "high_z": 44,
+  "low_ceiling": 27,
+  "high_ceiling": 55,
+  "ceiling_break": 76,
+  "well_key": "brass",
+  "specimens": {
+    "A": {
+      "center": [
+        34,
+        59
+      ],
+      "radius": 14,
+      "level": "low"
+    },
+    "B": {
+      "center": [
+        125,
+        56
+      ],
+      "radius": 14,
+      "level": "high"
+    },
+    "C": {
+      "center": [
+        80,
+        58
+      ],
+      "radius": 15,
+      "level": "high"
+    },
+    "D": {
+      "center": [
+        51,
+        58
+      ],
+      "radius": 14,
+      "level": "high"
+    }
+  },
+  "hood_key": {
+    "x_span": [
+      -10,
+      0
+    ],
+    "y_span": [
+      51,
+      65
+    ],
+    "bottom": 3,
+    "top": 13
+  },
+  "adapter_socket": {
+    "x_span": [
+      -12,
+      2
+    ],
+    "y_span": [
+      49,
+      67
+    ],
+    "depth": 15
+  },
+  "spare": {
+    "key": "round",
+    "lug_diameter": 22,
+    "ceiling_break": 52
+  },
+  "witness_groups": {
+    "1": {
+      "samples": [
+        "A",
+        "C"
+      ],
+      "focus": "high"
+    },
+    "2": {
+      "samples": [
+        "B",
+        "D"
+      ],
+      "focus": "low"
+    }
+  },
+  "optical_cone_tangent": 0.083,
+  "control": {
+    "omit_1": {
+      "role": 1,
+      "levels": {
+        "A": "high"
+      },
+      "answer": "B"
+    },
+    "omit_2": {
+      "role": 2,
+      "levels": {
+        "D": "low"
+      },
+      "answer": "ABD"
+    },
+    "omit_3": {
+      "role": 3,
+      "ceiling_break": 51,
+      "answer": "ABC"
+    },
+    "omit_4": {
+      "role": 4,
+      "well_key": "steel",
+      "answer": "ACD"
+    }
+  }
+}

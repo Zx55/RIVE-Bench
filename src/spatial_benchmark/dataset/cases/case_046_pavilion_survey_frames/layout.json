@@ -1,0 +1,67 @@
+{
+  "unit_mm": 90,
+  "color_order": [
+    "coral",
+    "blue",
+    "green",
+    "ivory"
+  ],
+  "reference": {
+    "upper": {
+      "key": "single",
+      "indexed_color": "green",
+      "free_color": "ivory"
+    },
+    "lower": {
+      "key": "double",
+      "indexed_color": "coral",
+      "free_color": "blue"
+    }
+  },
+  "frames": {
+    "A": {
+      "base_ccw": [
+        "blue",
+        "green",
+        "coral"
+      ],
+      "apex": "ivory",
+      "yaw_deg": 49
+    },
+    "B": {
+      "base_ccw": [
+        "coral",
+        "ivory",
+        "green"
+      ],
+      "apex": "blue",
+      "yaw_deg": 146
+    },
+    "C": {
+      "base_ccw": [
+        "blue",
+        "ivory",
+        "coral"
+      ],
+      "apex": "green",
+      "yaw_deg": 225
+    },
+    "D": {
+      "base_ccw": [
+        "ivory",
+        "green",
+        "blue"
+      ],
+      "apex": "coral",
+      "yaw_deg": 309
+    }
+  },
+  "source_coordinate_pad": 0.12,
+  "omissions": {
+    "1": "exchange_upper_balls",
+    "2": "exchange_lower_balls",
+    "3": "turn_lower_carrier",
+    "4": "exchange_frame_A_targets",
+    "5": "exchange_frame_C_targets"
+  }
+}

@@ -1,0 +1,5 @@
+# Mill guard sweep
+
+168 · Mill rotating guard swing
+
+Which corners of the white fence can be struck by the loose handle during the shown 90° closure? Pivot and handle geometry in a real painted mill coupling, two orthographic views give three-dimensional offset and horizontal/vertical pivot orientation, a third view reveals which fixed bolt pattern belongs to the mounting level, and a fourth shows fence corner locations which are identical for two depths superficially. A corner can be struck if its pivot radius lies within the annulus swept by the finite handle and inside the signed angular sweep and same height band. Base ACD; twin CD from changing only which stop clips the sweep. Extra photo shows spare handle with reversed hand and broad keyed mounting. Omit base image permit a farther pivot missing D; omit clamp view permit wrong sense missing C; omit fence photo allow B to sit inside same sector. Use short actual wording, “Which marker posts does the loose handle touch as the guard swings from the first stop to the second? Select all that apply.” Segment reach and angular inclusion must have a healthy pixel reserve. Hard.

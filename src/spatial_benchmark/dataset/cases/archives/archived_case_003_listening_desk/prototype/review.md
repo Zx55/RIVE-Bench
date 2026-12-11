@@ -1,0 +1,5 @@
+# Listening desk staged review
+
+The text and proxy stages confirmed a three-image chain and three answer-changing omissions. Native Blender reproduces the same roles using solid controller bodies and connector mounts, two swept rubber jackets, opaque clip plates and an actual raised open overpass. The initial bright pass washed out ivory marks and the desk surface. The final pass lowers light output across all stages and preserves the color and jacket contrasts in the native reads.
+
+The alternate middle world changes the jacket route and supports only in the central portion. To give that world's complete packet a source-visible solution, its withheld middle photo uses an overhead camera. Both retained camera poses are the same as the primary and exclude the affected jacket volume. The remaining two controls preserve all three poses and independently swap the yellow controller or move one copper label. Six retained native comparisons were reviewed within the recorded RGB tolerances. The final packet and Lean checks are retained as case 029. [Artifact locations](../../../../../../../docs/usage/README.md#retained-benchmark-artifacts)

@@ -1,0 +1,1 @@
+"""Authored indoor scene."""

@@ -1,0 +1,5 @@
+# Two prong cabinet ports
+
+169 · Cabinet access through perforated partitions
+
+Which slots will let you push the two-pronged tester straight in until both prongs touch their pads? Real electrician cabinet, fixed plate with two prongs at distinct heights and lateral positions. Four candidates from vestibule close-up. At each candidate, there are two registered partitions front/rear, separated depth. Parallel insertion uses a solid body, pair key determines orientation and stops rotation. Candidate C passes in base, twin A after physically shifting one rear partition. B clears front but rear slots are too close; D clears both compared solely by lateral coordinates, but its rear common pair is at wrong height. One candidate's front pair forms mirror alias with another bay. Transfer hardware profile from side image and key direction from fixed asymmetrical bracket. A supplemental angle shows stacked spare panel whose front key is backwards. Core photo shaft, front/fixture, rear. Require prongs with finite size and clear margins. Medium multi-choice comparator can be single if C vs A. Good hard if front and rear require distinct visible orientation transfer.

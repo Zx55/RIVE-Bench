@@ -1,0 +1,7 @@
+# Canopy ridge solution
+
+Align the photographs using the repeated paving joints, the common lettered row, and the transverse front seam that meets the canopy uprights. The two photographs expose opposite outer portions of the same canopy. A straight front rake above each outer post and the repeating steel rafters behind it show each flat roof face’s transverse slope. The question establishes that both faces continue to their common ridge.
+
+Extend the first rake inward from the left eave and the second inward from the right eave in the same transverse plane. The right face rises more steeply and the recovered join falls to the right of center, at the nearer of the two right-hand pads. The rails and rafters show that the two faces extend over the pad row in depth. Project the straight ridge vertically. The projection crosses **Pad C** in the primary item. In the private shallow east-face twin it crosses **Pad B**.
+
+Rectilinear image measurement uses the square paving crossings to recover the common floor chart. The painted pad insert edges give inward bounds for guaranteed pad coverage. The visible rake silhouettes give bounds on rise/run and on the relative heights of each face at the ends of the possible crossing interval. Camera and layout values serve as a separate check on the photographed world. The RGB fit uses the digitized marks and the declared pinhole and frame premises. The first image alone also fits buildable roofs over B, A, or D. The second image alone also fits a buildable roof over D.

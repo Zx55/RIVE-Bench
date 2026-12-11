@@ -1,0 +1,217 @@
+{
+  "unit": "mm",
+  "court": {
+    "tile": 500,
+    "asphalt_seam_y": -950,
+    "open_channel_y": 950,
+    "west_strip_x": -1000,
+    "east_strip_x": 1000
+  },
+  "plinth": {
+    "x": [
+      -450,
+      450
+    ],
+    "body_y": [
+      -340,
+      760
+    ],
+    "height": 1320,
+    "pads": [
+      {
+        "shape": "long_rect",
+        "center": [
+          -300,
+          -260
+        ],
+        "size": [
+          108,
+          62
+        ]
+      },
+      {
+        "shape": "large_circle",
+        "center": [
+          270,
+          -256
+        ],
+        "size": [
+          111,
+          111
+        ]
+      },
+      {
+        "shape": "square",
+        "center": [
+          301,
+          242
+        ],
+        "size": [
+          84,
+          84
+        ]
+      },
+      {
+        "shape": "small_circle",
+        "center": [
+          -285,
+          265
+        ],
+        "size": [
+          72,
+          72
+        ]
+      }
+    ],
+    "lower_z": 55
+  },
+  "viewing_height": 1000,
+  "observer": [
+    -2800,
+    0
+  ],
+  "targets": {
+    "A": {
+      "color": "amber",
+      "center": [
+        3000,
+        -3650
+      ]
+    },
+    "B": {
+      "color": "blue",
+      "center": [
+        3000,
+        -1150
+      ]
+    },
+    "C": {
+      "color": "red",
+      "center": [
+        3000,
+        1150
+      ]
+    },
+    "D": {
+      "color": "green",
+      "center": [
+        3000,
+        3650
+      ]
+    }
+  },
+  "worlds": {
+    "base": {
+      "base_shift": 0,
+      "yaw_180": false,
+      "station_y": 0,
+      "target_swap": false
+    },
+    "omit_1": {
+      "base_shift": -420,
+      "yaw_180": false,
+      "station_y": 0,
+      "target_swap": false
+    },
+    "omit_2": {
+      "base_shift": 0,
+      "yaw_180": true,
+      "station_y": 0,
+      "target_swap": false
+    },
+    "omit_3": {
+      "base_shift": 0,
+      "yaw_180": false,
+      "station_y": 1570,
+      "target_swap": false
+    },
+    "omit_4": {
+      "base_shift": 0,
+      "yaw_180": false,
+      "station_y": 0,
+      "target_swap": true
+    },
+    "twin": {
+      "base_shift": 0,
+      "yaw_180": true,
+      "station_y": 0,
+      "target_swap": false
+    }
+  },
+  "camera_pool": {
+    "1": {
+      "eye": [
+        12,
+        8.0,
+        1.08
+      ],
+      "aim": [
+        12,
+        0,
+        0.89
+      ],
+      "ortho_width": 2.45,
+      "roll_deg": 27,
+      "size": [
+        1200,
+        1040
+      ]
+    },
+    "2": {
+      "eye": [
+        0,
+        -0.6,
+        8.0
+      ],
+      "aim": [
+        0,
+        0,
+        0
+      ],
+      "ortho_width": 3.45,
+      "roll_deg": -5,
+      "size": [
+        1200,
+        1010
+      ]
+    },
+    "3": {
+      "eye": [
+        -2.52,
+        0.04,
+        8.0
+      ],
+      "aim": [
+        -2.52,
+        0.34,
+        0
+      ],
+      "ortho_width": 3.68,
+      "roll_deg": 4,
+      "size": [
+        1200,
+        1100
+      ]
+    },
+    "4": {
+      "eye": [
+        0.4,
+        0,
+        7.8
+      ],
+      "aim": [
+        2.225,
+        0,
+        0
+      ],
+      "ortho_width": 8.66,
+      "roll_deg": 90,
+      "size": [
+        1440,
+        544
+      ]
+    }
+  },
+  "public_height_assumptions": "The target centers and observer eye are at the same height where the original opaque plinth had vertical sides rising from the underside outline.",
+  "target_radius": 52
+}

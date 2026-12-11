@@ -1,0 +1,25 @@
+{
+  "title": "Bead-shop hoop display",
+  "unit_mm": 25,
+  "wire_radius": "0.07",
+  "ribbon_anchor": [-2.9, -4],
+  "tagged": "lower",
+  "brass": {
+    "lower": {"z": 0, "x": [-6, 6], "y": [-4, 4]},
+    "upper": {"z": 3, "x": [-4, 4], "y": [-4, 2]}
+  },
+  "hoops": {
+    "coral": {"axis": "x", "offset": -1, "span": [0, 8], "z": [1, 5], "tag": "A"},
+    "teal": {"axis": "y", "offset": 1, "span": [0, 2.9], "z": [-2, 5], "tag": "B"},
+    "gray_x": {"axis": "x", "offset": 3.6, "span": [-8, 8], "z": [-2, 2], "tag": "C"},
+    "gray_y": {"axis": "y", "offset": -5, "span": [-6, 2.6], "z": [-2, 2], "tag": "D"}
+  },
+  "question": "The hoops are flat rectangular loops. Which lettered hoops are interlocked with the brass hoop tied to the white ribbon? Consider each pair by itself. Select all that apply. One or more may be correct.",
+  "options": {"A": "Hoop A", "B": "Hoop B", "C": "Hoop C", "D": "Hoop D"},
+  "omission_controls": {
+    "01": "Shorten the lower hoop's north side to y=2.2 without altering its southern ribbon carrier or x span.",
+    "02": "Lower A's bottom edge from z=1 to z=-1 without moving its upper edge.",
+    "03": "Exchange the two identical graphite hoops' side-facing inventory labels.",
+    "04": "Tie the same ribbon around the upper hoop at the same horizontal location."
+  }
+}

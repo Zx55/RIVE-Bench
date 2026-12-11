@@ -1,0 +1,9 @@
+# Author review
+
+The private plan, CPU proxy, and dressed captures use the same five camera roles. The greybox exposed a clipped clamp 17 and a partly cropped cap. The dressed camera framing moved both into readable view. The first image still clips the edge of plate 17 while retaining both digits. The fifth image includes the greenhouse frame and plant without covering label or pipe geometry.
+
+The selected dressed order is service corner, lower east cross, lower west overpass, upper west cross, and upper east overpass. The source binder records an exact RGB file digest and pixel boxes for each sole decision cue, clamp registration, terminal, and capped residual arm. The paired tag control is private. Additional private controls change one crossing each and preserve all other declared source facts.
+
+The CPU proxy retained pixel-identical crops under every leave-one-out control. For the dressed stage, the evaluated camera frusta exclude both changed-volume bounds in all 20 retained comparisons. The Cycles renders still have small photometric changes from indirect lighting or denoising. The largest retained-image mean absolute maximum-channel difference is 0.120 out of 255. The maximum individual-channel change is 13. No retained photo contains a pixel with a change of 20 or more. These are visually equivalent controls for the intended routing clues. Byte-for-byte equality applies to the frozen hashes of the selected originals.
+
+The provisional layout score is 4 for the branched network and the plausible bypass-to-header loop at the lower overpass. The provisional query score is 3 for combining the marked deletion with four local crossing constraints and evaluating the reached component. The longest positive route requires registering five zones and taking two cross transitions. The layout sum is 7. Final difficulty depends on independent review and pilot calibration.

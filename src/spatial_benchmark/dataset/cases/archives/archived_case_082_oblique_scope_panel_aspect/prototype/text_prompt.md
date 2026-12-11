@@ -1,0 +1,5 @@
+# 203 · Panels in an oblique inspection scope
+
+**Question.** From the indicated viewing direction, which panels look wider than they are tall? **Choices.** Panel A through D.
+
+A fixed scope provides parallel level viewing from horizontal registered direction (3,4). Each vertical panel's bottom rail has independently photographed horizontal vector (dx,dy) and its side survey gives height H. A uses (10,0,7), B (0,10,7), C (9,−1,7), D (7,7,3). Its apparent width is abs(vy·dx−vx·dy)/sqrt(vx²+vy²). Base **AC**. The alternate fitted scope follows (4,3), giving **B**. True-width comparison admits ABCD. The working sight direction is carried by two aligned pins, with the visible eyepiece keyed to the same registration frame as three separate shots of scope, floor edges and measured heights. A spare rectangular card shares the paint but has no matching mount slot. Lean compares squared widths and heights exactly. The closest deciding difference in actual apparent width is at least 0.8 marking pitches; magnify pitch in the render. Type projected_appearance.

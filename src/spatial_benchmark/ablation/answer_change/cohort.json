@@ -1,0 +1,629 @@
+{
+  "primary_board_sha256": "d874189007454f461b7f961c6f64c5c16369a59320faaeeed1b81940c9cff017",
+  "pairs": [
+    {
+      "number": 16,
+      "case_id": "arcade_tile",
+      "scene": "runs/benchmark-210-refinement/author-a/016/checked/scene.json",
+      "proof_sources": "runs/benchmark-210-refinement/author-a/016/checked/proofs",
+      "render_pool": "runs/benchmark-210-refinement/author-a/016/native/dressed/arcade_tile",
+      "capture_sha256": "379b3d31dd8cb96e9adc6bf4a772d0e2f3c6587dcb3f0f55d02e70e66d74184c",
+      "view_ids": [
+        1,
+        2,
+        3
+      ],
+      "evidence_images": [
+        2
+      ],
+      "intervention": "Rotate the opposing recess pockets by a quarter turn while retaining the locator post and the frame keys.",
+      "judgment": "Recover the installed plate orientation from the pockets and through-bores, then transfer the arrow between registered views.",
+      "intervention_stage": "state_recovery"
+    },
+    {
+      "number": 26,
+      "case_id": "rain_garden_spillway",
+      "scene": "runs/benchmark-100/source-validity-repair/026/checked/scene.json",
+      "proof_sources": "runs/benchmark-100/source-validity-repair/026/checked/proofs",
+      "render_pool": "runs/benchmark-100/source-validity-repair/026/neutral-final/dressed/rain_garden_spillway",
+      "capture_sha256": "5e4127ad1b42bea80a1463e372738c362de6ac804e3434313f7eba55acb1665d",
+      "view_ids": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "evidence_images": [
+        1
+      ],
+      "intervention": "Reduce the apron fall along the axis measured by the orange-key side profile.",
+      "judgment": "Combine both registered slopes, then trace the downhill ray from the disk to a curb opening.",
+      "intervention_stage": "state_recovery"
+    },
+    {
+      "number": 33,
+      "case_id": "potting_stand",
+      "scene": "runs/benchmark-100/easy-quality/033/checked/scene.json",
+      "proof_sources": "runs/benchmark-100/easy-quality/033/checked/proofs",
+      "render_pool": "runs/benchmark-100/easy-quality/033/renders/dressed/potting_stand",
+      "capture_sha256": "059b05506b4b61fc011d5c9bcc779e05a3b6ae8cefd676d20a52dba6cb9a8f92",
+      "view_ids": [
+        1,
+        2
+      ],
+      "evidence_images": [
+        1
+      ],
+      "intervention": "Move the stand placement recorded by the three wet foot rings.",
+      "judgment": "Register the underside foot triangle, transfer the hanging-eye position, and identify the corresponding pot.",
+      "intervention_stage": "state_recovery"
+    },
+    {
+      "number": 40,
+      "case_id": "calibration_cassette",
+      "scene": "runs/benchmark-100/hard-expansion/candidate-001/checked-production-2/scene.json",
+      "proof_sources": "runs/benchmark-100/hard-expansion/candidate-001/checked-production-2/proofs",
+      "render_pool": "runs/benchmark-100/hard-expansion/candidate-001/renders/dressed/calibration_cassette",
+      "capture_sha256": "052cae8a5944d1dff4489b763fbc454d30f51f4bdc96f3b25fc38b6ebe242da9",
+      "view_ids": [
+        1,
+        2,
+        3,
+        6,
+        4,
+        5
+      ],
+      "evidence_images": [
+        6
+      ],
+      "intervention": "Change the depth-height spot correspondence in the third transmission film while preserving the other two projections.",
+      "judgment": "Reconstruct the hidden ball centers from all films, then test finite gauge clearance in the fixed guides.",
+      "intervention_stage": "state_recovery"
+    },
+    {
+      "number": 43,
+      "case_id": "resin_sections",
+      "scene": "runs/benchmark-100/hard-expansion/candidate-004/checked-final/scene.json",
+      "proof_sources": "runs/benchmark-100/hard-expansion/candidate-004/checked-final/proofs",
+      "render_pool": "runs/benchmark-100/hard-expansion/candidate-004/render/dressed/resin_sections",
+      "capture_sha256": "6279be3d33986f7feada793a156fef2fb542ee6665cae7426d5916c01b89871d",
+      "view_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "evidence_images": [
+        1
+      ],
+      "intervention": "Raise the two seam readings on one section row while retaining the other section rows and the cut height.",
+      "judgment": "Register and fit the two section surfaces, then test which marked locations meet the requested material condition.",
+      "intervention_stage": "state_recovery"
+    },
+    {
+      "number": 44,
+      "case_id": "arc_layout_trolley",
+      "scene": "runs/benchmark-100/hard-expansion/candidate-005/revision-01/checked-production/scene.json",
+      "proof_sources": "runs/benchmark-100/hard-expansion/candidate-005/revision-01/checked-production/proofs",
+      "render_pool": "runs/benchmark-100/hard-expansion/candidate-005/revision-01/reviewed-production/dressed/arc_layout_trolley",
+      "capture_sha256": "fa19211639331461c18c741dca56ea50bd65e395e3235aa57c10e26041cf6b89",
+      "view_ids": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "evidence_images": [
+        2
+      ],
+      "intervention": "Move floor marker A along its registered grid column.",
+      "judgment": "Infer the trolley's instant rotation from the rigid wheel geometry, then test which pins initially move toward their floor discs.",
+      "intervention_stage": "geometric_judgment"
+    },
+    {
+      "number": 45,
+      "case_id": "prism_cradle",
+      "scene": "runs/benchmark-goal-hard-r4/046/checked/scene.json",
+      "proof_sources": "runs/benchmark-goal-hard-r4/046/checked/proofs",
+      "render_pool": "runs/benchmark-goal-hard-r4/046/dressed/prism_cradle",
+      "capture_sha256": "7038ae7db7f10fd8da4f85d32e3c4a67a79dec961b6d8d77985c8914aa10f196",
+      "view_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        8,
+        7
+      ],
+      "evidence_images": [
+        7
+      ],
+      "intervention": "Move the fitted signed stop from the right position to the left position.",
+      "judgment": "Recover the active prism port from the two optical witnesses, then evaluate support containment and collar clearance at the installed stop.",
+      "intervention_stage": "geometric_judgment"
+    },
+    {
+      "number": 46,
+      "case_id": "pavilion_survey_frames",
+      "scene": "runs/benchmark-300/quality-repairs/a/047/checked/scene.json",
+      "proof_sources": "runs/benchmark-300/quality-repairs/a/047/checked/proofs",
+      "render_pool": "runs/benchmark-goal-hard-r4/047/dressed/pavilion_survey_frames",
+      "capture_sha256": "ad28eda8acfa175931c6a2aeab650381bfa57e6197d0c68f151990050672cee9",
+      "view_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "evidence_images": [
+        6
+      ],
+      "intervention": "Cap the upper seat and open the lower one while retaining the survey frame geometry.",
+      "judgment": "Bind the colored carrier ends to their installed axes, then compare the resulting three-dimensional orientation with the candidate frames.",
+      "intervention_stage": "geometric_judgment"
+    },
+    {
+      "number": 47,
+      "case_id": "tide_mark_trough",
+      "scene": "runs/benchmark-100/hard-expansion/candidate-009/checked-production/scene.json",
+      "proof_sources": "runs/benchmark-100/hard-expansion/candidate-009/checked-production/proofs",
+      "render_pool": "runs/benchmark-100/hard-expansion/candidate-009/render-neutral/dressed/tide_mark_trough",
+      "capture_sha256": "a635b5af81252f52bd46517f214b8cafbe5aa5801ee591226b7c508d571393c1",
+      "view_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "evidence_images": [
+        5
+      ],
+      "intervention": "Lower the identified hanger eye relative to the fixed height datum.",
+      "judgment": "Recover the old water plane from the registered liner traces, then test where each plumb line meets the floor tray.",
+      "intervention_stage": "geometric_judgment"
+    },
+    {
+      "number": 50,
+      "case_id": "screw_lift_tabs",
+      "scene": "runs/benchmark-100/hard-expansion/candidate-011/checked-production/scene.json",
+      "proof_sources": "runs/benchmark-100/hard-expansion/candidate-011/checked-production/proofs",
+      "render_pool": "runs/benchmark-100/hard-expansion/candidate-011/render-neutral/dressed/screw_lift_tabs",
+      "capture_sha256": "e88117dd72a89359bea68dd924e7204975587f0669f58b87f5e54491f38a96fb",
+      "view_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "evidence_images": [
+        5
+      ],
+      "intervention": "Raise the underside height of tab C while keeping its angular stop and the screw drive fixed.",
+      "judgment": "Infer lift from the thread spacing and starts, then check contact at each tab during the indicated half-turn.",
+      "intervention_stage": "geometric_judgment"
+    },
+    {
+      "number": 59,
+      "case_id": "overspray_order",
+      "scene": "runs/benchmark-100/hard-expansion/candidate-020/checked-production/scene.json",
+      "proof_sources": "runs/benchmark-100/hard-expansion/candidate-020/checked-production/proofs",
+      "render_pool": "runs/benchmark-100/hard-expansion/candidate-020/render-neutral/dressed/overspray_order",
+      "capture_sha256": "0e657e3ee5a273a99c35895bfbdd2d02bf0aea2ce7c97a8f4e6fb2f34dd8fca5",
+      "view_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "evidence_images": [
+        5
+      ],
+      "intervention": "Shift circular medallion B in the print registration frame.",
+      "judgment": "Infer which covers were above the print from the overspray witnesses, then test complete footprint protection at the new location.",
+      "intervention_stage": "geometric_judgment"
+    },
+    {
+      "number": 67,
+      "case_id": "tender_cords",
+      "scene": "runs/benchmark-100/hard-expansion/candidate-028/checked-production/scene.json",
+      "proof_sources": "runs/benchmark-100/hard-expansion/candidate-028/checked-production/proofs",
+      "render_pool": "runs/benchmark-100/hard-expansion/candidate-028/render-neutral/dressed/tender_cords",
+      "capture_sha256": "772efea858ddd972efb56cf6a2a3d591e842fb92f12432dd83460e8f75a51f6b",
+      "view_ids": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "evidence_images": [
+        4
+      ],
+      "intervention": "Reroute tray D at the numbered sleeves and reel guide.",
+      "judgment": "Recover each continuous ordered cord route across the paired tray views, then test whether neighboring inverse detours eliminate the whole route.",
+      "intervention_stage": "state_recovery"
+    },
+    {
+      "number": 72,
+      "case_id": "library_bay_lids",
+      "scene": "runs/benchmark-100/final-expansion/candidate-073/revision-01/final/checked/scene.json",
+      "proof_sources": "runs/benchmark-100/final-expansion/candidate-073/revision-01/final/checked/proofs",
+      "render_pool": "runs/benchmark-100/final-expansion/candidate-073/revision-01/candidate/pool/dressed/library_bay_lids",
+      "capture_sha256": "d41e206538e228ced3a9cd84bb20f3b3d671c3ef1626cd4e7e91a41eefedb913",
+      "view_ids": [
+        1,
+        2,
+        3
+      ],
+      "evidence_images": [
+        3
+      ],
+      "intervention": "Move the far seam notch beneath the covered library bench.",
+      "judgment": "Register the board ends across opposing views and project the resulting hidden seam under the objects on the cloth.",
+      "intervention_stage": "state_recovery"
+    },
+    {
+      "number": 76,
+      "case_id": "bicycle_court_pennant",
+      "scene": "runs/benchmark-100/final-expansion/candidate-081/checked/scene.json",
+      "proof_sources": "runs/benchmark-100/final-expansion/candidate-081/checked/proofs",
+      "render_pool": "runs/benchmark-100/final-expansion/candidate-081/render-readable/dressed/bicycle_court_pennant",
+      "capture_sha256": "aa0b1d0c387fb4c44e84201303dd6d63c1516696d40466d4c5bef6733308a62e",
+      "view_ids": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "evidence_images": [
+        2
+      ],
+      "intervention": "Move the pennant tether to the nearer post while retaining the ambiguous reflected screen location.",
+      "judgment": "Use the installed tether to resolve the reflected tip height, then compare it with the fixed sign edges.",
+      "intervention_stage": "state_recovery"
+    },
+    {
+      "number": 78,
+      "case_id": "park_camera_obscura",
+      "scene": "runs/benchmark-300/quality-repairs/b/090/checked/scene.json",
+      "proof_sources": "runs/benchmark-300/quality-repairs/b/090/checked/proofs",
+      "render_pool": "runs/benchmark-300/quality-repairs/b/090/pool",
+      "capture_sha256": "ed23463b4c49c696a6d11504edf0292c11fd989939c42e9acee6fac5f1e8affb",
+      "view_ids": [
+        1,
+        4,
+        2,
+        3
+      ],
+      "evidence_images": [
+        4
+      ],
+      "intervention": "Shift the violet lamp within the registered plan while leaving the calibrated projection opening fixed.",
+      "judgment": "Infer the opening from the reference lamp and interior spot, then test the rays of the candidate lamps.",
+      "intervention_stage": "geometric_judgment"
+    },
+    {
+      "number": 86,
+      "case_id": "indexed_sliding_shutter",
+      "scene": "runs/benchmark-130/author-101-110/104/home-premise/checked/scene.json",
+      "proof_sources": "runs/benchmark-130/author-101-110/104/home-premise/checked/proofs",
+      "render_pool": "runs/benchmark-130/author-101-110/104/verified/pool",
+      "capture_sha256": "5815ad822607c2d592e9b829d2cc3dc11672cdaa7066b92d032140de87c42d90",
+      "view_ids": [
+        1,
+        2,
+        3,
+        6,
+        4,
+        5
+      ],
+      "evidence_images": [
+        1
+      ],
+      "intervention": "Translate the indexed witness strip to a different installed displacement.",
+      "judgment": "Combine the two modular witnesses within the travel stops and test the translated cover openings.",
+      "intervention_stage": "state_recovery"
+    },
+    {
+      "number": 88,
+      "case_id": "three_plane_relay",
+      "scene": "runs/benchmark-300/quality-repairs/b/107/checked/scene.json",
+      "proof_sources": "runs/benchmark-300/quality-repairs/b/107/checked/proofs",
+      "render_pool": "runs/benchmark-130/source-revision/107-final/neutral",
+      "capture_sha256": "c5a726a669b4d732f1eeaa9df123abf413be5d73955718de887c12347d4f8fe7",
+      "view_ids": [
+        1,
+        8,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "evidence_images": [
+        8
+      ],
+      "intervention": "Move the finite exit plane toward the registered frame origin.",
+      "judgment": "Propagate each launch through the three finite mirrors, then check whether it reaches the relocated exit in the actual travel direction.",
+      "intervention_stage": "geometric_judgment"
+    },
+    {
+      "number": 90,
+      "case_id": "indexing_shuttle",
+      "scene": "runs/benchmark-130/author-111-120/111/freeze-v3/checked/scene.json",
+      "proof_sources": "runs/benchmark-130/author-111-120/111/freeze-v3/checked/proofs",
+      "render_pool": "runs/benchmark-130/author-111-120/111/freeze-v3/pool/dressed/indexing_shuttle",
+      "capture_sha256": "7db58fddcd8f0a82c5c8ec6ee4245d9953ab48335765e59fabf4d6a60b00950c",
+      "view_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "evidence_images": [
+        3
+      ],
+      "intervention": "Translate the paired slide rails by one registered floor interval.",
+      "judgment": "Compose the two rotations and the installed translation about their distinct pivots, then verify the final pin and bore occupancy.",
+      "intervention_stage": "state_recovery"
+    },
+    {
+      "number": 95,
+      "case_id": "two_link_access_arm",
+      "scene": "runs/benchmark-130/author-111-120/117/freeze-v5/checked/scene.json",
+      "proof_sources": "runs/benchmark-130/author-111-120/117/freeze-v5/checked/proofs",
+      "render_pool": "runs/benchmark-130/author-111-120/117/freeze-v5/pool/dressed/two_link_access_arm",
+      "capture_sha256": "b2c7336fc64b38fb526965aadc4627abbd9b78082d38cdadfb7b7e20299265f8",
+      "view_ids": [
+        1,
+        5,
+        2,
+        3,
+        4
+      ],
+      "evidence_images": [
+        1
+      ],
+      "intervention": "Shorten the two equally sized working links represented by the bearing-span witness.",
+      "judgment": "Recover the allowable elbow positions and test complete link clearance for each fitted socket.",
+      "intervention_stage": "state_recovery"
+    },
+    {
+      "number": 104,
+      "case_id": "crate_corner_turn",
+      "scene": "runs/benchmark-180/author-a/133/checked/scene.json",
+      "proof_sources": "runs/benchmark-180/author-a/133/checked/proofs",
+      "render_pool": "runs/benchmark-180/author-a/133/neutral",
+      "capture_sha256": "124fb431d8d8d19b4e2f8883acfa4925da71e738bb9c104b8007e53158958bbb",
+      "view_ids": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "evidence_images": [
+        4
+      ],
+      "intervention": "Reverse the working quarter-turn at the same starting pin.",
+      "judgment": "Map the crate to each station frame and check the complete swept corner against the wall.",
+      "intervention_stage": "state_recovery"
+    },
+    {
+      "number": 108,
+      "case_id": "folded_tank_connected_mats",
+      "scene": "runs/benchmark-goal-hard-r5/139/checked/scene.json",
+      "proof_sources": "runs/benchmark-goal-hard-r5/139/checked/proofs",
+      "render_pool": "runs/benchmark-goal-hard-r5/139/dressed/folded_tank_connected_mats",
+      "capture_sha256": "e675af2068f9242f98d24eae367ec8f37538d5d684a8807a7fb953e24c3b9020",
+      "view_ids": [
+        1,
+        2,
+        6,
+        3,
+        4,
+        5
+      ],
+      "evidence_images": [
+        5
+      ],
+      "intervention": "Reconnect the active feed to the high port and the capped spare to the low port.",
+      "judgment": "Follow the active line, recover its installed liquid level, and check whole-mat wet and dry regions on the folded beds.",
+      "intervention_stage": "state_recovery"
+    },
+    {
+      "number": 115,
+      "case_id": "drawer_front_catch",
+      "scene": "runs/benchmark-300-corrections/157/checked/scene.json",
+      "proof_sources": "runs/benchmark-300-corrections/157/checked/proofs",
+      "render_pool": "runs/benchmark-300-corrections/intermediate-visual-adjustment/drawer_front_catch",
+      "capture_sha256": "737a3b671dc47f26284f5d9a29784d03cef01e81fb1031dff1db490c941f4a16",
+      "view_ids": [
+        4,
+        1,
+        2,
+        3,
+        5
+      ],
+      "evidence_images": [
+        5
+      ],
+      "intervention": "Translate the installed rear gate and its two lips in the shared lateral datum.",
+      "judgment": "Check front entry clearance, apply each guide offset, and test complete jaw clearance at the displaced rear gate.",
+      "intervention_stage": "geometric_judgment"
+    },
+    {
+      "number": 118,
+      "case_id": "swept_camera_sign_visibility",
+      "scene": "runs/benchmark-300-corrections/161/checked/scene.json",
+      "proof_sources": "runs/benchmark-300-corrections/161/checked/proofs",
+      "render_pool": "runs/benchmark-goal-hard-r4/161/dressed/swept_camera_sign_visibility",
+      "capture_sha256": "30abcb0ef7edb2cf99c137e76bad24d5f1837e7e31ad4e57ce528b4532b4d030",
+      "view_ids": [
+        1,
+        2,
+        3,
+        6,
+        4,
+        5
+      ],
+      "evidence_images": [
+        6
+      ],
+      "intervention": "Move the fitted camera-lift latch from the raised detent to the flush detent.",
+      "judgment": "Recover the actual camera track elevations, then require full-sign visibility over each entire horizontal sweep.",
+      "intervention_stage": "state_recovery"
+    },
+    {
+      "number": 131,
+      "case_id": "two_lamp_yard",
+      "scene": "runs/benchmark-300-corrections/181/checked/scene.json",
+      "proof_sources": "runs/benchmark-300-corrections/181/checked/proofs",
+      "render_pool": "runs/benchmark-300-corrections/dressed/two_lamp_yard",
+      "capture_sha256": "2c792968403632dda0cc3edd725a094dc510f9b0f8fad34c8bf2deeed68ff2f9",
+      "view_ids": [
+        1,
+        4,
+        2,
+        3
+      ],
+      "evidence_images": [
+        1
+      ],
+      "intervention": "Extend the reference post shadow while keeping its top and the independent screen gauge fixed.",
+      "judgment": "Infer the shared lamp height from the shadow ray, then evaluate whole-mat illumination in the separate trial setup.",
+      "intervention_stage": "state_recovery"
+    },
+    {
+      "number": 141,
+      "case_id": "opposed_refraction_grates",
+      "scene": "runs/benchmark-210/author-b/200/checked/scene.json",
+      "proof_sources": "runs/benchmark-210/author-b/200/checked/proofs",
+      "render_pool": "runs/benchmark-210/author-b/200/neutral",
+      "capture_sha256": "2a8d6d3f59eac95f3de74756370f7f358eaa0028f512a13aba6ea949326c8084",
+      "view_ids": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "evidence_images": [
+        1
+      ],
+      "intervention": "Change the depth of the marked floor relative to the common water-entry datum.",
+      "judgment": "Recover both refracted floor intersections and test whether one grate passes both rays.",
+      "intervention_stage": "state_recovery"
+    },
+    {
+      "number": 154,
+      "case_id": "orthogonal_sled_crossing",
+      "scene": "runs/benchmark-goal-hard-r1/227/checked/scene.json",
+      "proof_sources": "runs/benchmark-goal-hard-r1/227/checked/proofs",
+      "render_pool": "runs/benchmark-goal-hard-r1/227/dressed/orthogonal_sled_crossing",
+      "capture_sha256": "dc10f2654bfffa2455595b929723f8bf253d487397bb7c16a17f043c7dd24c35",
+      "view_ids": [
+        5,
+        1,
+        2,
+        3,
+        4
+      ],
+      "evidence_images": [
+        5
+      ],
+      "intervention": "Move the fitted pause selector from four ticks to the bypass seat.",
+      "judgment": "Recompute the stopped and resumed sled trajectories, then compare their finite occupancy windows before cutoff.",
+      "intervention_stage": "state_recovery"
+    },
+    {
+      "number": 158,
+      "case_id": "raised_pans_split_spout",
+      "scene": "runs/benchmark-300/quality-repairs/d/233/scene.json",
+      "proof_sources": "runs/benchmark-300/quality-repairs/d/233/proofs",
+      "render_pool": "runs/benchmark-300/quality-repairs/d/233/pool",
+      "capture_sha256": "494577e3041f0ed7f7e2297849099b17fce531732859d6ae715761949091e1fd",
+      "view_ids": [
+        1,
+        4,
+        2,
+        3
+      ],
+      "evidence_images": [
+        3
+      ],
+      "intervention": "Move the keyed supply selector to the other branch seat.",
+      "judgment": "Recover high and low branch assignment and compare pan entries with lip and supply heights on the installed riser.",
+      "intervention_stage": "state_recovery"
+    },
+    {
+      "number": 160,
+      "case_id": "ballast_tray_support_and_torque",
+      "scene": "runs/benchmark-300-corrections/235/checked/scene.json",
+      "proof_sources": "runs/benchmark-300-corrections/235/checked/proofs",
+      "render_pool": "runs/benchmark-300-corrections/dressed/ballast_tray_support_and_torque",
+      "capture_sha256": "c2e9e44c0e412bf371141ec35afa7ae76a9571dbe88044a7cb051495fed06e5a",
+      "view_ids": [
+        5,
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "evidence_images": [
+        6
+      ],
+      "intervention": "Move the retained ballast cartridge from the square seat to the round seat.",
+      "judgment": "Register the loaded tray and combine the component mass moments before testing the support and torque conditions.",
+      "intervention_stage": "state_recovery"
+    },
+    {
+      "number": 175,
+      "case_id": "film_gate_episodes",
+      "scene": "runs/benchmark-300-corrections/256/checked/scene.json",
+      "proof_sources": "runs/benchmark-300-corrections/256/checked/proofs",
+      "render_pool": "runs/benchmark-300-corrections/dressed/film_gate_episodes",
+      "capture_sha256": "1c86f143f94337fbed927d35db17dceb16641ea970969bb0bb91946e89eb4706",
+      "view_ids": [
+        1,
+        4,
+        2,
+        3
+      ],
+      "evidence_images": [
+        4
+      ],
+      "intervention": "Move the fitted travel stop to a later point on the same film rail.",
+      "judgment": "Intersect the visibility and recording windows with permitted travel and count separate positive-length exposures.",
+      "intervention_stage": "geometric_judgment"
+    },
+    {
+      "number": 179,
+      "case_id": "counter_gear_first_white",
+      "scene": "runs/benchmark-300-corrections/260/checked/scene.json",
+      "proof_sources": "runs/benchmark-300-corrections/260/checked/proofs",
+      "render_pool": "runs/benchmark-300-corrections/dressed/counter_gear_first_white",
+      "capture_sha256": "cdcd82f4043f6ccd1ed59cdede0a5efd1b2bbf3c79dd4a2d454a44d478ede6df",
+      "view_ids": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "evidence_images": [
+        1
+      ],
+      "intervention": "Replace the crossed working belt with the uncrossed routing.",
+      "judgment": "Infer drive sense from the installed routing, then compare the first qualifying green and white events under the receiving and shutdown windows.",
+      "intervention_stage": "state_recovery"
+    }
+  ]
+}

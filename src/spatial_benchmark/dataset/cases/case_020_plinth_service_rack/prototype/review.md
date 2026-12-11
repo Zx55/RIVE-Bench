@@ -1,0 +1,9 @@
+# Review gates
+
+The text and raster schematic stages were reviewed before Blender. The four observations encode a discrete contact chain followed by a two-point planar fit. The question describes the guides and the binary detents and makes a physical depth premise explicit. It asks a geometric seat/fail question about the resulting shoe.
+
+The clean stages test camera polarity and equipment identity. The dressed scene adds conservation carts, folded storage, packaging and bench supplies outside the witness faces. A stationary carriage baffle shields the lower photograph from a distinct upper-pad shadow that was visible in an earlier trial. The adjustable pad and stem meshes retain their direct camera and shadow visibility. Cycles omits those parts from indirect diffuse and glossy tracing. Matte bronze shaft ends and dark direction and letter marks keep the feature centers and chart orientation visible in a reduced image.
+
+The inspection workflow evaluates first hits against the underlying meshes, then measures pad edges and actual rim transitions in the native RGB rasters. The signed chart uses both datum squares and the direction arrow. Final source admission requires that all four options have disjoint fit/clearance bounds and each one-view omission changes the answer while preserving all other pictures within a checked low-level RGB tolerance.
+
+The pixel measurements allow a two-pixel error in each native mark coordinate. The two locator centers set a shared scale and signed basis, and the bound propagates their error into both measured pin-to-socket assignments. The relevant mismatch is the smaller maximum distance over the two assignments. The source theorem uses the resulting outward-rounded intervals and the public mating-depth premise. The exact world theorem checks the independent modeled dimensions.

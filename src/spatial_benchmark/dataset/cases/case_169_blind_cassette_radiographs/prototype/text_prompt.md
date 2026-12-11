@@ -1,0 +1,9 @@
+# Blind Cassette Radiographs
+
+**Stem.** Which marked probes can move through their marked stroke without touching a ball inside the cartridge? Each probe follows its own straight bore. Select all that apply. **Options.** Probe A, B, C, D.
+
+**Source plan.** (1–3) Three separate registered radiographs in a service lab show measured perpendicular projections XY, XZ and YZ. Each image contains aligned asymmetrical calibration pins showing handedness and repeated cassette edge coordinates. Images may be illustrated as a backlit physical radiograph print, with balls of different depth intentionally creating co-projected spots only when intended by the exact model. No stamped ball IDs. (4) An oblique installed holder image reveals the keyed open front face and its explicit stop depth as a visible threaded collar at x=3. Probe letters correspond to the four repeated YZ bore centers in the same front photograph. Frame the face so the actual balls remain hidden. The holder can seat in a physically plausible reverse entry orientation with identical loose films. Extra loose holder photo shows a rear inspection cap (visibly blind) and an unused long probe.
+
+**Verification.** Use the unique 3-D coordinate join across all three films. Each two-view subset has one concrete re-pairing with the same retained center projections and a different key. Independently select the active front x=0 rather than the rear x=6. Certify swept depth `(0,3)` and finite probe/ball radius, selecting BC. The nearest far sphere center is 2 units beyond the stop and transverse unmatched centers are at least 4 units apart. Use radius 0.45 ball and a probe radius <=0.1. A plan projection by itself accepts only C when depth is ignored. This is one matching decision plus the independent active face selection.
+
+The draft option labels map to the final display as `ACDB`.

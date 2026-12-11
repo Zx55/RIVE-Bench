@@ -1,0 +1,7 @@
+# Solution
+
+The connected pairs are **A and B**. Image 1 gives the fixed lettered copper pattern and image 2 gives the loose green pattern. The paired green holes move from left in image 2 to right under the common upright header in image 3. Reflect the full green chart horizontally, exchanging the bay columns and reversing the pattern within each bay. The fitted brass pin in image 6 selects the middle and bottom rows of the loose three-row sheet. Align those two rows against the two copper rows. The upper and lower ring surveys in images 4 and 5 locate the test points on this front frame.
+
+Both ring centers are clear in every bay. In A and B, the common clear strip nearest the header joins the two side runs from the rings. In C and D, the branches start the same way, but the header-side route stops and the apparent downstream detour is cut by one of the plates. The common opening remains separated into different components at the ring centers.
+
+Both screens separately connect all four pairs. The four registered intersections have the same union and the same counts of clear cells and side links. Comparing just the two steps nearest either ring also gives the same result in every bay. Holding the face fixed and using the other fitted detent gives **B and C**. Omitting the face reversal while keeping the installed detent gives **A, B and C**. Omitting both operations gives **A and C**.

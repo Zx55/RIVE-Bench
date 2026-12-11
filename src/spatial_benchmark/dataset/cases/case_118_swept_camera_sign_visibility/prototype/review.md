@@ -1,0 +1,9 @@
+# Continuity and source review
+
+The native scene has two levels of physical camera rails, a separate fitted riser, a movable blue mask, a fixed grey post, and one finite rectangular sign. The third image shows both mask and post in the foreground. Their independent scale remains readable above the background slide marks. The second image orders X from positive at left to negative at right, so the rear view does not silently reverse a route.
+
+The public image packet admits BC. In a separately rendered control, only the fitted riser moves to the flush detent and the answer becomes B. A second rerender leaves the raised riser alone and fits the mask to its other physical carrier position, giving C. The held geometry remains registered, and every source role has a checked omission that changes the answer. The disconnected spare mask does not register to the carrier or the camera rails.
+
+The exact source Lean proof checks each of the four options. An independent ±3 pixel analysis of the physical plate faces and sign depth confirms all options. The closest public accepted slide retains 0.555 tick after uncertainty. A's endpoint footprints stay at least 1.096 ticks clear and its center-only path stays clear by at least 0.165 tick, yet the full sign overlaps the mask during mid-stroke by at least 0.695 tick in both projected dimensions. The near and far faces of each physical blocker are included in the clearance bounds.
+
+Across the public and flush-control images, only the installed riser reading changes. The four non-riser source views and the spare view have zero channel difference at the 99th percentile. Four isolated pixels differ by more than four channel values. Independent Lean replay reproduces both proof receipts, and repeat export reproduces the released PNG bytes and manifest.

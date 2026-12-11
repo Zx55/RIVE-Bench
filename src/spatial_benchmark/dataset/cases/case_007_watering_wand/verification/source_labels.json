@@ -1,0 +1,19 @@
+{
+  "public_premises": {
+    "level_hood_lens_height_m": 1.5,
+    "center_to_reticle_slope": 0.05,
+    "photo_scale_unit_m": 1
+  },
+  "grid_stud_pairs": [
+    [[-2, -1], [-2, 8]],
+    [[6, 0], [6, 4]],
+    [[2, 4], [6, 4]]
+  ],
+  "face_axes": ["Y", "X"],
+  "eye_row_plaques": {
+    "A": 6,
+    "B": 6,
+    "C": 6,
+    "D": 3
+  }
+}

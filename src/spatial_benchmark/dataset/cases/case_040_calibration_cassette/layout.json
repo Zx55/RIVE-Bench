@@ -1,0 +1,265 @@
+{
+  "title": "Calibration cassette",
+  "unit_mm": 100,
+  "extent_units": 5,
+  "ball_radius_units": 0.27,
+  "gauge_radius_units": 0.29,
+  "question": "The parallel-beam radiographs show the same six balls with the guide plates removed. The plates seat flush at the ends of the cassette. A round-ended gauge as thick as the yellow reference passes straight through each same-letter pair of guide centers. Which passes avoid touching any ball? Select all that apply.",
+  "options": {
+    "A": "Pass A",
+    "B": "Pass B",
+    "C": "Pass C",
+    "D": "Pass D"
+  },
+  "world": {
+    "balls": [
+      [
+        2,
+        1,
+        3
+      ],
+      [
+        2,
+        2,
+        4
+      ],
+      [
+        3,
+        1,
+        1
+      ],
+      [
+        3,
+        4,
+        2
+      ],
+      [
+        4,
+        1,
+        2
+      ],
+      [
+        4,
+        4,
+        4
+      ]
+    ],
+    "guides": {
+      "A": [
+        [
+          1,
+          0,
+          2.6
+        ],
+        [
+          1,
+          5,
+          3.8
+        ]
+      ],
+      "B": [
+        [
+          3,
+          0,
+          2.6
+        ],
+        [
+          2.2,
+          5,
+          4.2
+        ]
+      ],
+      "C": [
+        [
+          3,
+          0,
+          3.8
+        ],
+        [
+          3.9,
+          5,
+          3.8
+        ]
+      ],
+      "D": [
+        [
+          1.8,
+          0,
+          3
+        ],
+        [
+          3,
+          5,
+          3.4
+        ]
+      ]
+    }
+  },
+  "views": [
+    {
+      "title": "TOP",
+      "kind": "film",
+      "axis_h": 0,
+      "axis_v": 1,
+      "flip_h": false
+    },
+    {
+      "title": "FRONT PLATE",
+      "kind": "plate",
+      "axis_h": 0,
+      "axis_v": 2,
+      "end": 0,
+      "flip_h": false
+    },
+    {
+      "title": "FRONT",
+      "kind": "film",
+      "axis_h": 0,
+      "axis_v": 2,
+      "flip_h": false
+    },
+    {
+      "title": "REAR PLATE",
+      "kind": "plate",
+      "axis_h": 0,
+      "axis_v": 2,
+      "end": 1,
+      "flip_h": true
+    },
+    {
+      "title": "SIDE",
+      "kind": "film",
+      "axis_h": 1,
+      "axis_v": 2,
+      "flip_h": true
+    }
+  ],
+  "omit_overrides": {
+    "01": {
+      "balls": [
+        [
+          2,
+          1,
+          3
+        ],
+        [
+          2,
+          4,
+          4
+        ],
+        [
+          3,
+          1,
+          1
+        ],
+        [
+          3,
+          4,
+          2
+        ],
+        [
+          4,
+          1,
+          2
+        ],
+        [
+          4,
+          2,
+          4
+        ]
+      ]
+    },
+    "02": {
+      "guide": [
+        "A",
+        0,
+        [
+          2.2,
+          0,
+          4.2
+        ]
+      ]
+    },
+    "03": {
+      "balls": [
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          2,
+          2,
+          4
+        ],
+        [
+          3,
+          1,
+          3
+        ],
+        [
+          3,
+          4,
+          2
+        ],
+        [
+          4,
+          1,
+          1
+        ],
+        [
+          4,
+          4,
+          4
+        ]
+      ]
+    },
+    "04": {
+      "guide": [
+        "B",
+        1,
+        [
+          3,
+          5,
+          1.8
+        ]
+      ]
+    },
+    "05": {
+      "balls": [
+        [
+          2,
+          1,
+          3
+        ],
+        [
+          2,
+          2,
+          4
+        ],
+        [
+          3,
+          1,
+          2
+        ],
+        [
+          3,
+          4,
+          1
+        ],
+        [
+          4,
+          1,
+          4
+        ],
+        [
+          4,
+          4,
+          2
+        ]
+      ]
+    }
+  },
+  "guide_aperture_radius_units": 0.39,
+  "guide_plate_thickness_units": 0.03
+}

@@ -1,0 +1,7 @@
+# Survey courtyard cast-shadow prototype
+
+Catalog 03 combines cast-shadow evidence with calibration and transfer. The case recovers the ground point beneath a horizontal ring suspended behind a privacy screen and then checks which straight strings cross a drain over its two flush plates. Flat half-metre paving and two continuous contrasting stripes supply a common ground frame. The ring, screen, reference post, rig, drain, plates, bronze band and anchor sockets are part of the task geometry.
+
+The five originals contribute sun displacement per height, the hidden ring’s cast location, the matching installation height, strip-crossing geometry, and the common screen-to-query registration. The spare ring supplies a visible mounting datum in shade. A horizontal annulus with an inline horizontal wire avoids a second directional cue from anisotropic shadow shear or an upright’s cast stem. A private elevated oracle shows the target and query patch directly.
+
+Provisional difficulty is medium, with layout 2/5 and query 3/5. The single required layout bridge connects task-relevant paving strips. The question combines two light displacement components, a physical height and a separate cast point before four distinct geometric comparisons. The two plates, uncovered drain segments and all four anchors remain fixed under appearance dressing. Only unrelated litter and props in the service bay are added at the dressed stage.

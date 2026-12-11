@@ -1,0 +1,193 @@
+{
+  "units": "millimetres",
+  "axis": "+x to the right from the audience, +y away from the audience, +z up",
+  "track_pitch": 500,
+  "available_tracks": [
+    -1,
+    0,
+    1,
+    2,
+    3
+  ],
+  "flat_face_y_offset": -20,
+  "flat_depth": 40,
+  "stage_edge_y": -2300,
+  "stage_deck_z": 550,
+  "audience_toe_board_top_z": 755,
+  "tracks_end_x": 3990,
+  "flats": {
+    "red": {
+      "span_x": [
+        -2150,
+        -300
+      ],
+      "span_z": [
+        650,
+        2700
+      ],
+      "rgb": [
+        154,
+        60,
+        54
+      ],
+      "socket_x": -500
+    },
+    "ochre": {
+      "span_x": [
+        -2650,
+        1360
+      ],
+      "span_z": [
+        1040,
+        2700
+      ],
+      "rgb": [
+        185,
+        142,
+        64
+      ]
+    },
+    "blue": {
+      "span_x": [
+        300,
+        3090
+      ],
+      "span_z": [
+        650,
+        2700
+      ],
+      "rgb": [
+        60,
+        107,
+        138
+      ],
+      "socket_x": 500
+    }
+  },
+  "socket_y_offset": -40,
+  "socket_z": 790,
+  "strips": {
+    "A": {
+      "center": [
+        4720,
+        100
+      ],
+      "direction": [
+        2,
+        -1
+      ]
+    },
+    "B": {
+      "center": [
+        4720,
+        -1110
+      ],
+      "direction": [
+        2,
+        2
+      ]
+    },
+    "C": {
+      "center": [
+        6000,
+        100
+      ],
+      "direction": [
+        2,
+        1
+      ]
+    },
+    "D": {
+      "center": [
+        6000,
+        -1110
+      ],
+      "direction": [
+        2,
+        -2
+      ]
+    }
+  },
+  "captures": {
+    "1": {
+      "size": [
+        1100,
+        720
+      ],
+      "eye": [
+        -1380,
+        -16000,
+        1240
+      ],
+      "focal_px": 6000,
+      "axis": "+y"
+    },
+    "2": {
+      "size": [
+        1100,
+        720
+      ],
+      "eye": [
+        1380,
+        -16000,
+        1240
+      ],
+      "focal_px": 6000,
+      "axis": "+y"
+    },
+    "3": {
+      "size": [
+        810,
+        1050
+      ],
+      "eye": [
+        5030,
+        -265,
+        5600
+      ],
+      "focal_px": 1111,
+      "axis": "-z"
+    }
+  },
+  "worlds": {
+    "base": {
+      "tracks": {
+        "red": 0,
+        "ochre": 1,
+        "blue": 2
+      }
+    },
+    "omit-1": {
+      "tracks": {
+        "red": 3,
+        "ochre": 1,
+        "blue": 2
+      }
+    },
+    "omit-2": {
+      "tracks": {
+        "red": 0,
+        "ochre": 1,
+        "blue": -1
+      }
+    },
+    "omit-3": {
+      "tracks": {
+        "red": 0,
+        "ochre": 1,
+        "blue": 2
+      },
+      "exchange_strip_directions": [
+        "B",
+        "C"
+      ]
+    },
+    "steep-reverse": {
+      "tracks": {
+        "red": 2,
+        "ochre": 1,
+        "blue": 0
+      }
+    }
+  }
+}

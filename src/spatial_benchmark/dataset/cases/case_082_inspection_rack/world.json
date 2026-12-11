@@ -1,0 +1,29 @@
+{
+  "rail_y": [0.0, 0.36, 0.79],
+  "thickness": 0.018,
+  "view_height": 1.11,
+  "eye": [-0.62, -0.60],
+  "other_eye": [0.42, -1.37],
+  "back_y": 1.24,
+  "datum_studs_x": [-0.414, 0.402],
+  "dot_radius": 0.019,
+  "screens": {
+    "red": {"outer": [-0.776, 0.498, 0.67, 1.50], "slots": [[-0.21, -0.071], [0.018, 0.118]], "color": "a7715e"},
+    "blue": {"outer": [-0.641, 0.606, 0.69, 1.64], "slots": [[-0.30, -0.187], [-0.107, 0.145]], "color": "688599"},
+    "green": {"outer": [-0.475, 0.780, 0.71, 1.545], "slots": [[-0.191, 0.140]], "color": "789b82"}
+  },
+  "slot_heights": [0.98, 1.25],
+  "dots": {
+    "A": {"name": "yellow", "x": -0.084, "color": "d3a55e"},
+    "B": {"name": "purple", "x": 0.11, "color": "9d76a6"},
+    "C": {"name": "red", "x": 0.29, "color": "bd6558"},
+    "D": {"name": "blue", "x": 0.51, "color": "4086b1"}
+  },
+  "worlds": {
+    "base": {"order": ["red", "blue", "green"], "moved_eye": false, "slot_variant": false},
+    "swap_near": {"order": ["blue", "red", "green"], "moved_eye": false, "slot_variant": false},
+    "swap_far": {"order": ["red", "green", "blue"], "moved_eye": false, "slot_variant": false},
+    "altered_slot": {"order": ["red", "blue", "green"], "moved_eye": false, "slot_variant": true},
+    "moved_eye": {"order": ["red", "blue", "green"], "moved_eye": true, "slot_variant": false}
+  }
+}

@@ -1,0 +1,36 @@
+# Local experiment assets and outputs
+/work_dirs/
+/work_dir/
+/data/
+/log/
+/logs/
+*.log
+/assets/models/
+/third-party/moge/
+/third-party/utils3d/
+/third-party/vggt/
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+.direnv/
+.venv/
+venv/
+
+# Python build and tool output
+__pycache__/
+*.py[cod]
+build/
+dist/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+.ipynb_checkpoints/
+
+# Editor and OS files
+.idea/
+*.swp
+.DS_Store

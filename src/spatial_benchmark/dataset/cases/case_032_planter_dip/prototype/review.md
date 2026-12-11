@@ -1,0 +1,7 @@
+# Case 040 stage review
+
+The authored five-role RGB prototype isolates the planar tank area, the water-level change in a fixed vertical chart, the matching stone's exposed face and the work board chart. Four labelled wooden-board sockets remain distinguishable. Every three-dimensional state is checked for a fully submerged solid with a positive water rise and the same total liquid volume at the start and finish. Each changed world yields a different valid answer. At this stage all 20 retained prototype rasters match byte for byte.
+
+The prototype Blender review found one hidden horizontal ruler. The production bench puts both rulers in view without exposing the depth of the paver. A bronze T3 bracket folds across the outside corner, providing a visible mark on both the tank plan and its front window. The native bent bracket and metal rim belong to the fixture. The top-down tank view adds a work brush, tape spool and an empty pot beyond the measured interior. The dressed board retains the fence, multi-hole bushing row and numbered rail while changing the bench context.
+
+The five complete native matched alternatives render each role separately at its original camera pose. Fourteen retained decoded arrays are exact. The remaining six preserve every metrological pick and have at most three levels of channel difference. The final packet and Lean checks are retained as checkpoint case 046. [Artifact locations](../../../../../../docs/usage/README.md#retained-benchmark-artifacts)

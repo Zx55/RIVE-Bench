@@ -1,0 +1,7 @@
+# Reed-screen patio prototype
+
+A yellow-flowered terracotta pot rests on a wall shelf directly over a known line of floor studs. Two level photos see opposite stretches of shelf beyond the ends of one opaque reed panel. In each photo the whole feasible row is in frame, and the plant is absent from the visible section. This gives opposite half-intervals on the same rear row. A downward photograph registers four paver centers in a separate foreground row. Compare their plan distances to every value allowed by both oblique views.
+
+The visual prototype shares the nominal plant, pavers, reed slab and calibrated camera geometry across all three roles. A camera near the teal strip rules out the exposed left segment. The camera near the rust strip rules out the exposed right segment. The corresponding support boundaries map to opposite halves of the same tile chart. The pavers are fully outside those two frusta. Their labels and positions come from the independent downward chart. A shadow-free silhouette is the physical intervention target, and unrelated surroundings remain stationary.
+
+The three omission controls move the same pot in either direction along its permitted row or exchange two pavers. Each movement would reveal decisive evidence only in the withheld capture. The final proposal keeps one patio zone and four substantive single-choice options. Provisional difficulty scores are layout 1 and query 2.

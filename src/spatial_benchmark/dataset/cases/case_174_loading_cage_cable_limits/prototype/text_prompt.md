@@ -1,0 +1,5 @@
+# Cable around loading cage
+
+**Stem.** Which hooks can be reached along their mounted cable guides with the issued cable? Select all that apply. **Options.** Hook A through Hook D.
+
+Cable length 12; guide path lengths 11, 7, 14, 9. B cuts through the solid cage infill but ends outside, so omitting intermediate obstruction yields ABD. C's plan distance is 9 but the disjoint upstand adds five; ignoring it yields ACD. The mounted reel uses a direct feed junction. The same guide network with an alternate cradle takes two lead units to reach the same junction, yielding D. This control preserves the plan framing and reverse view of the cage/riser. Use a high view with all four guides labeled plus a reverse oblique that shows the tall infill and C's upstand; the reel close-up includes live keyed socket and station datum. A supplemental photo shows parked reel by the spare offset channel with a visible disconnected interface. Lean checks axis-aligned segment/box crossing and total spatial guide length. No endpoint lies in the cage.

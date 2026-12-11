@@ -1,0 +1,7 @@
+# Shading strip on a dock receiver
+
+**Stem.** In which setups is more than half of the marked working strip shaded? Select all that apply. **Options.** Setup A / Setup B / Setup C / Setup D.
+
+**World and minimum cue plan.** Four dock fixtures share a clearly marked indigo working strip from −3 to 3 and a long detached calibration ruler from −6 to 6. Sun shields generate shadow intervals A `[−4,−1]`, B `[−2,2]`, C `[3.5,10]`, D `[−6,−2]∪[2,6]`. Each working strip has visible paired metal tips as boundaries. Oblique close view establishes the strip and loaded shadow across all four marked trays. Additional overhead view registers shadow edges at the same scale and avoids ambiguity about which bands touch it. A supplemental view of the gauge in the same workspace makes its endpoint assignment tempting but the ruler is visibly off the receiver. The painted indigo boundaries and tips directly establish the physical span, so H=0 conservatively. Hard shadows can be generated with explicitly modeled opaque shields and a near-directional light. Distinguish dark paint and shading through a shared adjacent reference under each shield.
+
+**Answer/check.** B. Actual covered lengths A–D are 2, 4, 0, 2 with threshold 3. The wrong ruler reaches different coverage lengths 3, 4, 2.5, 8 with threshold 6, giving D. Require pixel-plane ruler bounds, pad endpoint contrast, and at least a one-unit coverage margin at the final reading. Lean uses union overlap for disjoint intervals and preserves 2x exact integer arithmetic.

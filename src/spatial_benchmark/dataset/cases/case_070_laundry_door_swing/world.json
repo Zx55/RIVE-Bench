@@ -1,0 +1,21 @@
+{
+  "units": "metres",
+  "axes": "x east along the shared hall wall, y north into the rooms, z up",
+  "doors": {
+    "laundry": {"hinge": [-1.68, -0.04], "width": 0.96, "thickness": 0.044, "height": 2.04, "open_degrees": 27, "upper_panel": "reeded_glass"},
+    "linen": {"hinge": [0.82, -0.04], "width": 0.96, "thickness": 0.044, "height": 2.04, "open_degrees": 27, "upper_panel": "solid"}
+  },
+  "furniture": {
+    "oak_stool": {"axis": [-1.43, -0.74], "radius": 0.195},
+    "wicker_hamper": {"axis": [1.16, -0.76], "radius": 0.235},
+    "coat_stand": {"axis": [-2.24, -0.65], "radius": 0.20}
+  },
+  "control_stool_axis": [-1.43, -1.52],
+  "cameras": {
+    "laundry": {"position": [-0.69, 1.72, 1.46], "look_at": [-1.98, 0.36, 1.05], "vertical_fov": 61},
+    "hall": {"position": [-0.52, -3.93, 2.30], "look_at": [-0.42, -0.09, 0.95], "vertical_fov": 53},
+    "low_leaf": {"position": [1.26, -2.13, 0.68], "look_at": [1.1, -0.30, 0.43], "vertical_fov": 34},
+    "side_entry": {"position": [3.21, -1.72, 1.56], "look_at": [2.69, -3.52, 1.23], "vertical_fov": 51},
+    "oracle": {"position": [-0.25, -0.45, 5.75], "look_at": [-0.25, -0.54, 0.0], "vertical_fov": 34}
+  }
+}

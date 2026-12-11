@@ -1,0 +1,75 @@
+{
+  "venue": "Waterside mill timber rail turn tests",
+  "units": "m",
+  "rail": {
+    "left": -1.82,
+    "right": 2.58,
+    "radius": 0.014
+  },
+  "guide_length": 6.7,
+  "guides": {
+    "A": {
+      "widths": [
+        1.65,
+        1.69
+      ],
+      "clip": 0,
+      "rotation": 0
+    },
+    "B": {
+      "widths": [
+        0.4,
+        2.9
+      ],
+      "clip": 0,
+      "rotation": 180
+    },
+    "C": {
+      "widths": [
+        0.4,
+        2.9
+      ],
+      "clip": 1.02,
+      "rotation": 90
+    },
+    "D": {
+      "widths": [
+        0.23,
+        2.65
+      ],
+      "clip": 1.6,
+      "rotation": 270
+    }
+  },
+  "controls": {
+    "1": {
+      "left": -2.26
+    },
+    "2": {
+      "right": 1.92
+    },
+    "3": {
+      "A": {
+        "widths": [
+          1.29,
+          1.43
+        ]
+      }
+    },
+    "4": {
+      "B": {
+        "clip": 0.73
+      }
+    },
+    "5": {
+      "C": {
+        "clip": 0
+      }
+    },
+    "6": {
+      "D": {
+        "clip": 0.6
+      }
+    }
+  }
+}

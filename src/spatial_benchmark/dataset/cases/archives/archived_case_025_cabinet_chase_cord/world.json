@@ -1,0 +1,97 @@
+{
+  "outer_span": 2.4,
+  "true_recesses": {
+    "front": 0.7,
+    "rear": 0.58
+  },
+  "decoy_recesses": {
+    "front": 1.06,
+    "rear": 0.2
+  },
+  "eye_heights": {
+    "front": 0.62,
+    "rear": 1.5
+  },
+  "recess_lane_centers": {
+    "true": 0.0,
+    "decoy": 1.45
+  },
+  "cord_lengths": {
+    "A": 1.25,
+    "B": 1.55,
+    "C": 0.95,
+    "D": 1.95
+  },
+  "cameras": {
+    "front": {
+      "position": [
+        -1.44,
+        -1.04,
+        1.61
+      ],
+      "look_at": [
+        0.38,
+        0.043,
+        0.9
+      ],
+      "vertical_fov": 52
+    },
+    "rear": {
+      "position": [
+        3.83,
+        -1.09,
+        1.85
+      ],
+      "look_at": [
+        2.06,
+        0.057,
+        1.1
+      ],
+      "vertical_fov": 55
+    },
+    "side": {
+      "position": [
+        1.19,
+        -3.57,
+        1.33
+      ],
+      "look_at": [
+        1.19,
+        -0.81,
+        1.11
+      ],
+      "vertical_fov": 47
+    },
+    "deep_neighbor": {
+      "position": [
+        -0.75,
+        1.04,
+        0.87
+      ],
+      "look_at": [
+        0.61,
+        1.57,
+        0.29
+      ],
+      "vertical_fov": 27
+    },
+    "shallow_neighbor": {
+      "position": [
+        3.14,
+        1.03,
+        0.89
+      ],
+      "look_at": [
+        2.28,
+        1.55,
+        0.275
+      ],
+      "vertical_fov": 28
+    }
+  },
+  "controls": {
+    "deep_front": 1.06,
+    "shallow_rear": 0.2,
+    "short_span": 2.1
+  }
+}

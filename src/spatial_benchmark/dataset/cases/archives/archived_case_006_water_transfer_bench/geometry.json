@@ -1,0 +1,121 @@
+{
+  "units": "mm",
+  "premise": "all vessels vented to one ambient pressure, same water at rest",
+  "rack_reference_heights": [
+    690,
+    1490
+  ],
+  "connector_highest_elevation": 450,
+  "station_x_mm": {
+    "triangle": 0,
+    "ring": 725,
+    "receiver": 2000
+  },
+  "vessel_footprint_mm2": {
+    "triangle": 180000,
+    "ring": 180000,
+    "receiver": 340000
+  },
+  "vessel_inner_floor_z_mm": {
+    "triangle": 525,
+    "ring": 525,
+    "receiver": 635
+  },
+  "vessel_max_water_z_mm": {
+    "triangle": 1530,
+    "ring": 1530,
+    "receiver": 1575
+  },
+  "opening_radius_mm": 22,
+  "worlds": {
+    "base": {
+      "triangle_height": 1190,
+      "ring_height": 945,
+      "link": "triangle",
+      "port_elevations": {
+        "A": 1275,
+        "B": 745,
+        "C": 1070,
+        "D": 1445
+      },
+      "receiver_height_mm": 1190,
+      "fill_liters_excluding_hose": {
+        "triangle": 119.7,
+        "ring": 75.6,
+        "receiver": 188.7
+      },
+      "answer": "C"
+    },
+    "omit_1": {
+      "triangle_height": 1370,
+      "ring_height": 945,
+      "link": "triangle",
+      "port_elevations": {
+        "A": 1275,
+        "B": 745,
+        "C": 1070,
+        "D": 1445
+      },
+      "receiver_height_mm": 1370,
+      "fill_liters_excluding_hose": {
+        "triangle": 152.1,
+        "ring": 75.6,
+        "receiver": 249.9
+      },
+      "answer": "A"
+    },
+    "omit_2": {
+      "triangle_height": 1190,
+      "ring_height": 945,
+      "link": "ring",
+      "port_elevations": {
+        "A": 1275,
+        "B": 745,
+        "C": 1070,
+        "D": 1445
+      },
+      "receiver_height_mm": 945,
+      "fill_liters_excluding_hose": {
+        "triangle": 119.7,
+        "ring": 75.6,
+        "receiver": 105.4
+      },
+      "answer": "B"
+    },
+    "omit_3": {
+      "triangle_height": 1190,
+      "ring_height": 945,
+      "link": "triangle",
+      "port_elevations": {
+        "A": 1275,
+        "B": 745,
+        "C": 1445,
+        "D": 1070
+      },
+      "receiver_height_mm": 1190,
+      "fill_liters_excluding_hose": {
+        "triangle": 119.7,
+        "ring": 75.6,
+        "receiver": 188.7
+      },
+      "answer": "D"
+    }
+  },
+  "camera_charts": {
+    "1": {
+      "px_per_mm": 0.6,
+      "reference_mm": 510,
+      "reference_px": 751
+    },
+    "2": {
+      "px_per_mm": 0.38,
+      "reference_mm": 0,
+      "reference_px": 267
+    },
+    "3": {
+      "px_per_mm": 0.625,
+      "reference_mm": 595,
+      "reference_px": 746
+    }
+  }
+}

@@ -1,0 +1,161 @@
+{
+  "title": "Contact die rolling fixture",
+  "unit_mm": 10,
+  "die_half_width": 3,
+  "pad_radius": 0.61,
+  "probe_radius": 0.19,
+  "question": "The die tips once over each joined edge of the open channel, without sliding or twisting. At the dock, which plungers in the fitted frame touch brass? Select all that apply.",
+  "options": {
+    "A": "Plunger A",
+    "B": "Plunger B",
+    "C": "Plunger C",
+    "D": "Plunger D"
+  },
+  "routes": [
+    "EENENN",
+    "NENNEE"
+  ],
+  "active_route": 0,
+  "copper": [
+    [
+      -3,
+      -2,
+      2
+    ],
+    [
+      -3,
+      -2,
+      -2
+    ],
+    [
+      -3,
+      0,
+      0
+    ],
+    [
+      2,
+      -3,
+      2
+    ],
+    [
+      0,
+      -3,
+      0
+    ],
+    [
+      -2,
+      3,
+      2
+    ],
+    [
+      2,
+      3,
+      2
+    ],
+    [
+      0,
+      3,
+      0
+    ],
+    [
+      -2,
+      2,
+      3
+    ],
+    [
+      0,
+      0,
+      3
+    ],
+    [
+      3,
+      0,
+      0
+    ],
+    [
+      3,
+      2,
+      2
+    ],
+    [
+      0,
+      -3,
+      2
+    ]
+  ],
+  "probes": {
+    "A": [
+      -2,
+      2,
+      3
+    ],
+    "B": [
+      2,
+      2,
+      3
+    ],
+    "C": [
+      3,
+      2,
+      -2
+    ],
+    "D": [
+      3,
+      -2,
+      0
+    ]
+  },
+  "omissions": {
+    "01": {
+      "copper_move": [
+        [
+          0,
+          -3,
+          2
+        ],
+        [
+          0,
+          -3,
+          -2
+        ]
+      ]
+    },
+    "02": {
+      "copper_move": [
+        [
+          -3,
+          -2,
+          2
+        ],
+        [
+          -3,
+          2,
+          2
+        ]
+      ]
+    },
+    "03": {
+      "routes": [
+        "EENNEN",
+        "NENNEE"
+      ]
+    },
+    "04": {
+      "active_route": 1
+    },
+    "05": {
+      "probe": [
+        "D",
+        [
+          3,
+          1,
+          0
+        ]
+      ]
+    },
+    "07": {
+      "probe_turn": false
+    }
+  },
+  "probe_turn": true
+}

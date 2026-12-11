@@ -1,0 +1,5 @@
+# Brace and platform stop source review
+
+The setup sketches carry the four option identities. In Image 4, the D scale has 14 equal intervals from its cyan origin to the pink end. The D pin aligns at 12 and has two visible ticks before the end, leaving no overlapping endpoint markers. The independent pad and overhang measurements total 10. The 3-pixel measurement intervals leave at least 1.437 scale units of positive D clearance, and the observed incorrect index-added calculation still overruns the span by at least 0.145 units.
+
+Each source plate has an answer-changing omission control. Change A's near index to 1 for ACD, change the second key to 2 for ABD, raise anchor 0's rating to 11 for BCD, or narrow the D stop span to 8 for C. Only the registration image changes its readings in the private render. The remaining renders differ by at most one RGB channel value and preserve all calibrated readings. The supplementary easel has unbolted point feet that cannot engage the broad indexed anchors.

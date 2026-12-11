@@ -1,0 +1,7 @@
+# Opposed transfer heads source review
+
+The standard endpoint-only check admits both A and C. C has positive clearance at the initial and final poses, and fails the continuous criterion between them. At tick 2, both centers occupy slot 1. In every other setting the minimum separation is one slot. A also passes the independent final fin gates, yielding **A**.
+
+Native views 1 and 2 show the replacement insert fixtures and indexed pins. Native view 3 registers both frames to the installed ring, and native view 4 identifies the working exit and release bearings. Native view 6 shows the common ring and actual head widths, starts and calibrated rate. Native view 7 shows the actual drive engagement pins for both heads. Native view 5 is a supplementary rack photograph, released at position 4.
+
+The source procedure reads the original-image timing, stops and bearings from calibrated pin centers. Under a three-pixel center perturbation, the source interval for the C south pin is [2.920, 3.094] ticks in the public world and [−0.089, 0.087] in the synchronous control. All other data remain fixed. The Lean verdicts separately check both fin gates and the minimum clockwise and counterclockwise separation. The relative center gap is affine on every motion segment between starts and stops. The proof of strict separation under nonnegative interpolation certifies that the examined critical events suffice over these continuous segments.

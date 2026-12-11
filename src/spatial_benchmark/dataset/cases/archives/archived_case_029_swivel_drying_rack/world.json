@@ -1,0 +1,31 @@
+{
+  "wall": {"front_y": 0, "width": 3.52},
+  "pivot_xy": [0, -0.46],
+  "rack_height": {"upper": 1.24, "lower": 0.89},
+  "turn": {"upper": [0.96, 0.28], "lower": [0.96, -0.28]},
+  "park": {"upper": 1, "lower": -1},
+  "park_fixtures": {
+    "receiver_abs_x": 1.161,
+    "receiver_min_abs_x": 1.112,
+    "tongue_radial_end": 1.172,
+    "tongue_radius": 0.013,
+    "stop_face_y": -0.447,
+    "frame_max_lateral": 0.372,
+    "frame_max_radial": 1.025,
+    "frame_max_outer_radius": 0.018
+  },
+  "clip_top_offset": 0.117,
+  "worlds": {
+    "base": {"owner": "upper", "socket": [-0.21, 0.72]},
+    "changed_before": {"owner": "lower", "socket": [0.21, 0.72]},
+    "changed_after": {"owner": "lower", "socket": [-0.21, 0.72]},
+    "reverse_stops": {"owner": "upper", "socket": [-0.21, 0.72], "park": {"upper": -1, "lower": 1}}
+  },
+  "hooks": {
+    "A": {"name": "far-right hook", "x": 1.071},
+    "B": {"name": "inner-left hook", "x": -0.625},
+    "C": {"name": "far-left hook", "x": -1.052},
+    "D": {"name": "inner-right hook", "x": 0.641}
+  },
+  "hook_yz": [-0.126, 0.535]
+}

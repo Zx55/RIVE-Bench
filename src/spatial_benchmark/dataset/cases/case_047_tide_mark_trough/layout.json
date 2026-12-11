@@ -1,0 +1,173 @@
+{
+  "package": "case_047_tide_mark_trough",
+  "unit": "metres",
+  "frame": "The two surveyed wall faces are x=+0.80 and y=-0.80. The waterline is given in these current level vat coordinates, with the bottom at z=0.",
+  "inner_half_width": 0.8,
+  "wall_height": 1.08,
+  "historical_water_plane": [
+    0.51,
+    0.275,
+    -0.235
+  ],
+  "liner_mount_keys": {
+    "front": {
+      "teal": [
+        -0.65
+      ],
+      "red": [
+        0.57,
+        0.68
+      ]
+    },
+    "side": {
+      "red": [
+        -0.68
+      ],
+      "graphite": [
+        0.49,
+        0.56,
+        0.63
+      ]
+    }
+  },
+  "tray_keys": {
+    "teal": [
+      [
+        -0.73,
+        -0.73
+      ]
+    ],
+    "red": [
+      [
+        0.72,
+        -0.73
+      ]
+    ],
+    "graphite": [
+      [
+        0.68,
+        0.73
+      ],
+      [
+        0.73,
+        0.68
+      ]
+    ]
+  },
+  "hanger_stem_offset_x": -0.16,
+  "hanger_base_radius": 0.05,
+  "hanger_eye_centers": {
+    "A": [
+      -0.48,
+      0.43,
+      1.05
+    ],
+    "B": [
+      0.08,
+      -0.45,
+      0.67
+    ],
+    "C": [
+      -0.44,
+      -0.09,
+      0.455
+    ],
+    "D": [
+      0.31,
+      0.26,
+      1.19
+    ]
+  },
+  "floor_patches": {
+    "A": [
+      -0.3,
+      0.08,
+      -0.08,
+      0.6
+    ],
+    "B": [
+      -0.022,
+      -0.53,
+      0.182,
+      -0.35
+    ],
+    "C": [
+      -0.52,
+      -0.273,
+      -0.2,
+      -0.127
+    ],
+    "D": [
+      0.54,
+      -0.119,
+      0.75,
+      0.13
+    ]
+  },
+  "prototype_uncertainty": {
+    "old_plane_slope_by_axis": [
+      0.025,
+      0.022
+    ],
+    "hanger_plan_center": 0.018,
+    "hanger_height": 0.025,
+    "each_patch_edge": 0.019
+  },
+  "controls": {
+    "omit_1": {
+      "only_role": 1,
+      "plane": [
+        0.682,
+        0.06,
+        -0.235
+      ],
+      "answer": "C"
+    },
+    "omit_2": {
+      "only_role": 2,
+      "plane": [
+        0.742,
+        0.275,
+        0.055
+      ],
+      "answer": "A"
+    },
+    "omit_3": {
+      "only_role": 3,
+      "eye": [
+        "A",
+        [
+          -0.28,
+          0.43,
+          1.05
+        ]
+      ],
+      "answer": "CD"
+    },
+    "omit_4": {
+      "only_role": 4,
+      "patch": [
+        "C",
+        [
+          -0.52,
+          -0.095,
+          -0.2,
+          0.051
+        ]
+      ],
+      "answer": "AD"
+    },
+    "omit_5": {
+      "only_role": 5,
+      "eye": [
+        "D",
+        [
+          0.31,
+          0.26,
+          0.36
+        ]
+      ],
+      "answer": "AC"
+    }
+  }
+}

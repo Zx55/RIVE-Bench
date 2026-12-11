@@ -1,0 +1,30 @@
+{
+  "package": "case_059_overspray_order",
+  "unit_mm": 80,
+  "frame": [0, 0, 16, 12],
+  "cover_order_above_print": {"green": true, "amber": true, "rust": false},
+  "cover_footprints": {
+    "green": [3.1, 3.3, 8.3, 9.95],
+    "amber": [7.5, 4.09, 13.75, 9.67],
+    "rust": [2.08, 1.25, 6.72, 4.92]
+  },
+  "ear_layouts": {
+    "green": {"witness": [0.83, 8.56, 2.13, 9.68], "neck": [2.13, 8.88, 3.1, 9.37]},
+    "amber": {"witness": [14.12, 7.61, 15.42, 8.73], "neck": [13.75, 7.96, 14.12, 8.45]},
+    "rust": {"witness": [3.54, 0.13, 4.84, 1.25], "neck": [3.94, 0.88, 4.44, 1.79]}
+  },
+  "medallions": {
+    "A": [4.36, 3.69, 0.86],
+    "B": [5.3, 7.72, 0.82],
+    "C": [11.63, 6.9, 0.88],
+    "D": [7.93, 6.2, 1.21]
+  },
+  "tolerance": {"edge": 0.11, "center": 0.10, "radius": 0.08},
+  "controls": {
+    "omit_1": {"role": 1, "order": ["green", false], "expected": "C"},
+    "omit_2": {"role": 2, "order": ["amber", false], "expected": "B"},
+    "omit_3": {"role": 3, "order": ["rust", true], "expected": "ABCD"},
+    "omit_4": {"role": 4, "footprint": ["green", [3.1, 3.3, 7.06, 9.95]], "expected": "BC"},
+    "omit_5": {"role": 5, "medallion": ["B", [1.65, 5.53, 0.82]], "expected": "CD"}
+  }
+}

@@ -1,0 +1,3 @@
+# Turntable and continuous silhouette review
+
+The two principal cabinet dimensions come from two square-on raw photos of the same distinctive cabinet. The start radial mark and fitted hard stop are physically distinct from the loose packaged spares. The full unoccluded orthographic support width is (Wcos	heta+Dsin	heta). Cauchy–Schwarz gives the maximal (sqrt{W^2+D^2}), attained in direction ((W,D)) when that direction belongs to the allowed arc. When the stop is earlier, the derivative stays positive and the width at the stop is the maximum. The four guide tests use those cases and propagate three pixel endpoint uncertainty.

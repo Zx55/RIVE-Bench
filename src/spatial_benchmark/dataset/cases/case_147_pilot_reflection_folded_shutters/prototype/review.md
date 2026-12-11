@@ -1,0 +1,7 @@
+# Reflected pilot and two-leg review
+
+The pilot card is an indirect geometric observation. Its spot is computed from the physically installed mirror and common emitter-to-test-eye reflected line at the upper test height. The reader inverts this observation to recover a real offset of the 45-degree mirror. The matching camera pool shows the emitter and card in the same registered frame. The pilot can be sampled separately from the lower shutter height.
+
+Each physical lower ray crosses the entry plane before reflection and exits through a different plane after reflection. Without the outgoing check B would be admitted. Without the incoming check D would be admitted. The alternate changes the guide offset, which moves the observed pilot spot rather than changing a named mount-state label. With each unchanged lower source role and the same shutters, the answer changes from AC to BC.
+
+The native ±3 pixel bands derive the hidden offsets [5.552,6.440] and [22.665,25.600]. The inferred pilot impact stays on the finite pane beyond the sampled card. Checking both thickness faces of each shutter leaves every public option separated by at least 1.023 ticks and every private option by more than 0.988 ticks. B clears the entry and pane before failing the exit. D clears the exit and pane but fails the entry. Only the pilot reading changes. Other images differ by at most one channel value. Independent Lean replay and repeat export reproduce the proof and public packet bytes.

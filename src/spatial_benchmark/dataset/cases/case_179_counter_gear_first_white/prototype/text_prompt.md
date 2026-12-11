@@ -1,0 +1,7 @@
+# Counter gear with gated green receptacle
+
+**Stem.** In which setups does a white strike happen before shutdown, with exactly one registered green strike before it? Green registers only while its receiving slot is open. Select all that apply. **Options.** Setup A through Setup D.
+
+White and green periods are 12 and 6 drive ticks. White phase/green phase/shutdown values are (8,3,9.5), (2,1,7.5), (8,1,9.5), (10,5,9.5). The independent gate windows are (1.5,4.5), (0.5,1.5), (2.5,8.5) and (0.5,5.5). C's first green at 1 is outside the window, while the second at 7 lies inside before white at 8. Both ignoring the window and considering only the first green yield AB for different reasons. D's cutoff makes the white event inapplicable. Raw live key ABC, spare opposed sense AD, ignored cutoff ABCD.
+
+Separate white/green disk views show phases and the 2:1 tooth ratio but omit the drive belt. A sector or linear hard-stop strip shows the surveyed green receptacle window in drive ticks. Put that window upstream of the belt so it remains unchanged in the alternative coupled sense. Matching disengaged spare belt context deliberately tempts the reversed phase order. The mounted close-up identifies the drive sense. Lean uses positive phase residues, two possible green visits before the first white, exact window gates, and a separate white cutoff. The key requires a timed independent receiving aperture, reducing overlap with the earlier ungated first-strike question.

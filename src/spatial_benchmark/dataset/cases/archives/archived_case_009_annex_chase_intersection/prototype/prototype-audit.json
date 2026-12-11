@@ -1,0 +1,240 @@
+{
+  "manifest_sha256": "ca375c66c8b2b0fe098cbce3c12e193ec1cc3a577d378fd2b00a18a840004907",
+  "base_answer": "B",
+  "controls": {
+    "01": {
+      "name": "west_socket_alternate_matching_east",
+      "answer": "A",
+      "digits": {
+        "01": {
+          "count": 29637,
+          "bbox_yx": [
+            [
+              411,
+              461
+            ],
+            [
+              767,
+              882
+            ]
+          ]
+        },
+        "02": {
+          "count": 0,
+          "bbox_yx": null
+        },
+        "03": {
+          "count": 0,
+          "bbox_yx": null
+        },
+        "04": {
+          "count": 0,
+          "bbox_yx": null
+        },
+        "05": {
+          "count": 0,
+          "bbox_yx": null
+        },
+        "06": {
+          "count": 0,
+          "bbox_yx": null
+        }
+      }
+    },
+    "02": {
+      "name": "east_socket_alternate_matching_west",
+      "answer": "AD",
+      "digits": {
+        "01": {
+          "count": 0,
+          "bbox_yx": null
+        },
+        "02": {
+          "count": 55768,
+          "bbox_yx": [
+            [
+              114,
+              0
+            ],
+            [
+              773,
+              1098
+            ]
+          ]
+        },
+        "03": {
+          "count": 0,
+          "bbox_yx": null
+        },
+        "04": {
+          "count": 0,
+          "bbox_yx": null
+        },
+        "05": {
+          "count": 0,
+          "bbox_yx": null
+        },
+        "06": {
+          "count": 0,
+          "bbox_yx": null
+        }
+      }
+    },
+    "03": {
+      "name": "raised_route_A",
+      "answer": "AB",
+      "digits": {
+        "01": {
+          "count": 0,
+          "bbox_yx": null
+        },
+        "02": {
+          "count": 0,
+          "bbox_yx": null
+        },
+        "03": {
+          "count": 12972,
+          "bbox_yx": [
+            [
+              237,
+              276
+            ],
+            [
+              588,
+              733
+            ]
+          ]
+        },
+        "04": {
+          "count": 0,
+          "bbox_yx": null
+        },
+        "05": {
+          "count": 0,
+          "bbox_yx": null
+        },
+        "06": {
+          "count": 0,
+          "bbox_yx": null
+        }
+      }
+    },
+    "04": {
+      "name": "inboard_route_C",
+      "answer": "BC",
+      "digits": {
+        "01": {
+          "count": 0,
+          "bbox_yx": null
+        },
+        "02": {
+          "count": 0,
+          "bbox_yx": null
+        },
+        "03": {
+          "count": 0,
+          "bbox_yx": null
+        },
+        "04": {
+          "count": 13134,
+          "bbox_yx": [
+            [
+              342,
+              303
+            ],
+            [
+              624,
+              832
+            ]
+          ]
+        },
+        "05": {
+          "count": 0,
+          "bbox_yx": null
+        },
+        "06": {
+          "count": 0,
+          "bbox_yx": null
+        }
+      }
+    },
+    "05": {
+      "name": "route_D_shifted_across_the_room",
+      "answer": "BD",
+      "digits": {
+        "01": {
+          "count": 0,
+          "bbox_yx": null
+        },
+        "02": {
+          "count": 0,
+          "bbox_yx": null
+        },
+        "03": {
+          "count": 0,
+          "bbox_yx": null
+        },
+        "04": {
+          "count": 0,
+          "bbox_yx": null
+        },
+        "05": {
+          "count": 38196,
+          "bbox_yx": [
+            [
+              17,
+              442
+            ],
+            [
+              949,
+              727
+            ]
+          ]
+        },
+        "06": {
+          "count": 0,
+          "bbox_yx": null
+        }
+      }
+    },
+    "06": {
+      "name": "different_installed_chase",
+      "answer": "AD",
+      "digits": {
+        "01": {
+          "count": 0,
+          "bbox_yx": null
+        },
+        "02": {
+          "count": 0,
+          "bbox_yx": null
+        },
+        "03": {
+          "count": 0,
+          "bbox_yx": null
+        },
+        "04": {
+          "count": 0,
+          "bbox_yx": null
+        },
+        "05": {
+          "count": 0,
+          "bbox_yx": null
+        },
+        "06": {
+          "count": 41118,
+          "bbox_yx": [
+            [
+              342,
+              413
+            ],
+            [
+              567,
+              801
+            ]
+          ]
+        }
+      }
+    }
+  }
+}

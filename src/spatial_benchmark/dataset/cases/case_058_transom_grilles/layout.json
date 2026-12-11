@@ -1,0 +1,127 @@
+{
+  "venue": "Greenhouse transom grille conservation",
+  "grid_pitch_m": 0.118,
+  "front": {
+    "A": [
+      "ooooo",
+      "o...o",
+      "o.o.o",
+      ".oooo",
+      ".o.o."
+    ],
+    "B": [
+      "ooooo",
+      "o...o",
+      "o.o.o",
+      ".o.oo",
+      ".oo.o"
+    ],
+    "C": [
+      "ooooo",
+      "o...o",
+      "o.o.o",
+      ".oooo",
+      ".o.o."
+    ],
+    "D": [
+      "ooo.o",
+      "o.o.o",
+      "o.o.o",
+      ".oooo",
+      "..o.o"
+    ]
+  },
+  "seated_rear": {
+    "A": [
+      "ooo.o",
+      "o.o.o",
+      "o.o.o",
+      "o.ooo",
+      "..o.o"
+    ],
+    "B": [
+      "ooooo",
+      "o...o",
+      "o.o.o",
+      "o.ooo",
+      ".o.o."
+    ],
+    "C": [
+      "ooooo",
+      "o.o.o",
+      "o...o",
+      "o..oo",
+      ".oo.o"
+    ],
+    "D": [
+      "ooooo",
+      "o.o.o",
+      "o...o",
+      "o.ooo",
+      ".o.o."
+    ]
+  },
+  "ring_start": [
+    0,
+    2
+  ],
+  "ring_end": [
+    4,
+    2
+  ],
+  "seating_rear_reflect": true,
+  "square_half_span_grid": 0.375,
+  "link_half_width_grid": 0.29,
+  "max_manufacture_face_error_grid": 0.031,
+  "max_seat_shift_axis_grid": 0.043,
+  "controls": {
+    "1": {
+      "change": "front",
+      "bay": "A",
+      "reopen": [
+        2,
+        1
+      ],
+      "close": [
+        3,
+        0
+      ]
+    },
+    "2": {
+      "change": "rear",
+      "bay": "D",
+      "reopen": [
+        2,
+        2
+      ],
+      "close": [
+        3,
+        0
+      ]
+    },
+    "3": {
+      "change": "seating",
+      "rear_reflect": false
+    },
+    "4": {
+      "change": "rings",
+      "bay": "A",
+      "end": [
+        1,
+        4
+      ]
+    },
+    "5": {
+      "change": "rings",
+      "bay": "C",
+      "end": [
+        2,
+        0
+      ]
+    },
+    "6": {
+      "change": "detent"
+    }
+  },
+  "independent_rival_answer": "ABC"
+}

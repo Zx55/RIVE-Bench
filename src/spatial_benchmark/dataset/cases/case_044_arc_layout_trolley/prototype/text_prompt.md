@@ -1,0 +1,9 @@
+# Arc-layout trolley text prototype
+
+A stage scenery shop uses a plywood trolley with two obliquely mounted fixed wheels to mark circular arcs. A pair of free ball supports stabilizes the chassis. The photograph set contains two low spindle inspections and two complementary overhead crops from the exact same starting pose. The deck, low tool tray, and camera crops hide the opposite axle and floor pairs where they would repeat necessary evidence.
+
+The public setup gives the two fixed no-sideways-slip wheels, the free ball supports, and the starting handle movement toward the visible green floor strip. The question asks which of the four lettered pins initially gets closer to its matching floor disc in plan. The intended inference plate locates the rotation center by intersecting both spindle lines, picks the correct sense by the handle's initial motion, and evaluates the sign of each pin-to-disc distance derivative.
+
+Use the floor joints and chassis landmarks to match both low views to the two distinct overhead orientations. Include the complete tread contact band and both visible ends of the fixed axle in each low crop. Capture the teal pair of fixed bumpers, rust corner stops, floor studs, and the asymmetric rivet spine as physical registration cues. The two overhead source roles should each cover one side of the fixture. Use high local contrast on axle end fittings and floor seams, preserving original photographic RGB without geometric overlays.
+
+Four candidate completions independently rotate either fixed axle or move one marked disc. If the one image modified by a rival is omitted from the release, that rival should remain consistent with the three retained originals. The expected base answer is A and D, with rival sets CD, D, AB, and ACD in source order. [Metric configuration](../layout.json)

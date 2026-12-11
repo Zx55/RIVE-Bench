@@ -1,0 +1,292 @@
+{
+  "height": 1.3,
+  "receiver": {
+    "x": -6.0,
+    "y_span": [
+      6.13,
+      9.87
+    ],
+    "z_span": [
+      0.03,
+      2.54
+    ]
+  },
+  "hood": {
+    "x_span": [
+      -3.21,
+      -3.2
+    ],
+    "y_span": [
+      0.11,
+      1.55
+    ],
+    "z_span": [
+      0.0,
+      2.11
+    ],
+    "opening_y": [
+      0.765,
+      0.82
+    ],
+    "opening_z": [
+      1.24,
+      1.36
+    ]
+  },
+  "mirror": {
+    "seats": [
+      0.0,
+      0.45
+    ],
+    "y_span": [
+      3.8,
+      4.124
+    ],
+    "z_span": [
+      0.94,
+      1.88
+    ]
+  },
+  "lamp_seats": [
+    7.0,
+    10.0
+  ],
+  "carts": [
+    {
+      "label": "A",
+      "x": -2.15,
+      "y": -1.65,
+      "half_width": 0.73,
+      "north": true,
+      "color": [
+        51,
+        103,
+        150
+      ]
+    },
+    {
+      "label": "B",
+      "x": -0.14,
+      "y": -1.65,
+      "half_width": 1.02,
+      "north": true,
+      "color": [
+        185,
+        113,
+        52
+      ]
+    },
+    {
+      "label": "C",
+      "x": -4.78,
+      "y": 6.18,
+      "half_width": 0.64,
+      "north": false,
+      "color": [
+        54,
+        136,
+        122
+      ]
+    },
+    {
+      "label": "D",
+      "x": -4.78,
+      "y": 7.82,
+      "half_width": 0.75,
+      "north": false,
+      "color": [
+        137,
+        104,
+        155
+      ]
+    }
+  ],
+  "cameras": [
+    {
+      "location": [
+        -4.0,
+        0.0,
+        1.3
+      ],
+      "aim": [
+        -3.2,
+        0.8,
+        1.3
+      ],
+      "half_height": 0.19,
+      "up": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "width": 980
+    },
+    {
+      "location": [
+        -4.5,
+        8.0,
+        1.36
+      ],
+      "aim": [
+        -6.0,
+        8.0,
+        1.29
+      ],
+      "half_height": 0.8,
+      "up": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "width": 980
+    },
+    {
+      "location": [
+        8.72,
+        -3.4,
+        3.35
+      ],
+      "aim": [
+        8.72,
+        0.05,
+        0.4
+      ],
+      "half_height": 0.43,
+      "up": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "width": 980
+    },
+    {
+      "location": [
+        -1.6,
+        2.05,
+        7.2
+      ],
+      "aim": [
+        -1.6,
+        2.05,
+        0.0
+      ],
+      "half_height": 0.435,
+      "up": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "width": 604
+    },
+    {
+      "location": [
+        -1.04,
+        -3.68,
+        3.82
+      ],
+      "aim": [
+        -1.04,
+        -1.66,
+        0.36
+      ],
+      "half_height": 0.46,
+      "up": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "width": 980
+    },
+    {
+      "location": [
+        -5.87,
+        7.02,
+        4.05
+      ],
+      "aim": [
+        -4.43,
+        7.02,
+        0.38
+      ],
+      "half_height": 0.51,
+      "up": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "width": 980
+    }
+  ],
+  "worlds": {
+    "base": {
+      "name": "base",
+      "disk_x": -2.0,
+      "disk_y": 6.0,
+      "radius": 0.13,
+      "mirror": 0.0,
+      "lamp": 10.0,
+      "swap_south": false,
+      "swap_west": false
+    },
+    "omit-1": {
+      "name": "omit-1",
+      "disk_x": -0.2,
+      "disk_y": 5.1,
+      "radius": 0.1105,
+      "mirror": 0.0,
+      "lamp": 10.0,
+      "swap_south": false,
+      "swap_west": false
+    },
+    "omit-2": {
+      "name": "omit-2",
+      "disk_x": -0.8,
+      "disk_y": 4.8,
+      "radius": 0.10400000000000001,
+      "mirror": 0.0,
+      "lamp": 10.0,
+      "swap_south": false,
+      "swap_west": false
+    },
+    "omit-3": {
+      "name": "omit-3",
+      "disk_x": -0.8,
+      "disk_y": 4.8,
+      "radius": 0.10400000000000001,
+      "mirror": 0.0,
+      "lamp": 7.0,
+      "swap_south": false,
+      "swap_west": false
+    },
+    "omit-4": {
+      "name": "omit-4",
+      "disk_x": -0.2,
+      "disk_y": 5.1,
+      "radius": 0.1105,
+      "mirror": 0.45,
+      "lamp": 10.0,
+      "swap_south": false,
+      "swap_west": false
+    },
+    "omit-5": {
+      "name": "omit-5",
+      "disk_x": -2.0,
+      "disk_y": 6.0,
+      "radius": 0.13,
+      "mirror": 0.0,
+      "lamp": 10.0,
+      "swap_south": true,
+      "swap_west": false
+    },
+    "omit-6": {
+      "name": "omit-6",
+      "disk_x": -2.0,
+      "disk_y": 6.0,
+      "radius": 0.13,
+      "mirror": 0.0,
+      "lamp": 10.0,
+      "swap_south": false,
+      "swap_west": true
+    }
+  }
+}

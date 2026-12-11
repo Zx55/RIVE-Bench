@@ -1,0 +1,7 @@
+# Terraced rainwater court prototype
+
+A hillside community garden has an upper rainwater court, a service lane behind the seedling benches, a lower path with a covered two-pipe crossover, a downhill valve shed, and two separate opaque receiver bays. The task distinguishes the two settled water levels by following the three pipe banks from photographed source sight tubes. It compares the recovered levels against real inspection-mouth upper edges seen later in the drained bays. The signed vertical difference between source and receiving ledgers is observed in a separate stair façade survey.
+
+The nominated eight source roles omit all authoring labels, world coordinates, measurements, and alternate frames. Each omitted role admits a separately checked physically plausible completion. Image 3 provides the tag ranks but hides the physical continuation. Image 8 shows that continuation without the tags. A reversed inlet register and an uncrossed but still covered installation are separate controls. The proposed catalogue composition is 18 + 22.
+
+The scene must fit two independent continuously open lower conduits. Open top vents stay above both water surfaces. All substantive visual per-option evidence is either directly observed, transferred by the public resting-water assumptions, or proven from its true shape. Garden planters and small case clutter stay away from the witnessed pipe stripe, badge, gauge and aperture patches.

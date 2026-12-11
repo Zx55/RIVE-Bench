@@ -1,0 +1,20 @@
+{
+  "package": "case_056_ribbon_edge",
+  "units": "millimetres",
+  "straight_length": 950,
+  "band_width": 104,
+  "return_radius": 80,
+  "return_lengths": [490, 550],
+  "swaps": [false, true],
+  "upper_clasps": {"A": [0, 166], "B": [1, 242], "C": [1, 662], "D": [0, 745]},
+  "lower_clasps": {"A": [0, 246], "B": [0, 333], "C": [1, 781], "D": [1, 704]},
+  "tape_length": 1150,
+  "bands": {"straight_mm": 3, "clasp_mm": 5, "bend_mm": 7, "tape_mm": 8},
+  "controls": {
+    "omit_1": {"role": 1, "swap": [0, true], "expected": "BD"},
+    "omit_2": {"role": 2, "swap": [1, false], "expected": "AC"},
+    "omit_3": {"role": 3, "upper": ["A", [0, 638]], "expected": "D"},
+    "omit_4": {"role": 4, "lower": ["C", [0, 781]], "expected": "ACD"},
+    "omit_5": {"role": 5, "tape_length": 950, "expected": "A"}
+  }
+}

@@ -1,0 +1,7 @@
+# Text and visual prototype
+
+An outdoor wash trough has two detached galvanized inner liners with pale deposits from one still-water surface. The matching bracket clips determine the liners' installed sides and signed axes. Their registered slopes recover the old gravity direction in the current vat frame. The separate plan and height photographs locate the brass eye centers. Compare their old-vertical floor intersections with the own-letter rectangles in the turned, separately photographed floor tray.
+
+The [world layout](../layout.json) stores the old plane, tray, modular hanger geometry and independent answer-changing interventions. The front and right liners meet at a physical keyed corner, so each old plane and intervention must preserve the seam height. The normalized vertical ratios act separately on the two coordinates. Each eye height scales both shifts, which makes the height photograph necessary. The plan uses the gold eye bore centers as the plumb origins and shows the fixed support feet separately.
+
+The five originals comprise two detached liner photos, the axial installed-hanger photo, the detached keyed tray, and the side photo of the same hanger units resting on the ruler datum. The six tested worlds change only one necessary visible role per intervention, apart from the reported one-level numerical camera variation. The separate height control leaves the measured plan evidence unchanged. [Production review](review.md) · [Source solution](../solution.md)

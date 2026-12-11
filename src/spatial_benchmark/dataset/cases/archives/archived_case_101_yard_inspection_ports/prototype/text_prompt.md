@@ -1,0 +1,5 @@
+# Yard inspection ports
+
+**Stem.** Which painted marks are visible from the marked stand through the yard door and the inspection grille? Select all that apply. **Options.** Target A through Target D.
+
+Eye, door, grille, marks are at depths 0, 1, 2, 3. Mark x coordinates are −6, −3, 3, 6. Door admits (−1.5, 2.5), grille admits (−4.5, 2.5). Door ray coordinates are −2, −1, 1, 2 and grille ray coordinates −4, −2, 2, 4. The near jamb and far grille independently reject A and D. Width and target-point margins are at least 0.5 units. The proposed survey frames floor datum and relevant depth planes without showing the inner aperture edges. Each edge is measured in a separate close-up. Replacing the door by a doorway admitting (−3,3) keeps the target and grille crops identical and yields ABC. This is an evidence ablation control; target state needs no inference. The supplemental photo shows a wide grille at its storage rack with visibly disengaged mounting lugs. Lean uses scaled integer interpolation and strict finite aperture membership.

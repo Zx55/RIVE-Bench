@@ -1,0 +1,22 @@
+{
+  "side_faces": [-1.08, 1.08],
+  "divider_thickness": 0.040,
+  "shelf_depth": 0.53,
+  "opening_y": [-0.275, 0.255],
+  "floor_z": 0.872,
+  "underside_z": 1.418,
+  "roof_z": 1.470,
+  "display_carton": {"width": 0.333, "depth": 0.276, "height": 0.236},
+  "stud_offset": 0.042,
+  "rails": {
+    "offset": {"x": -0.152, "screw_pattern": "square"},
+    "center": {"x": 0.0, "screw_pattern": "round"}
+  },
+  "worlds": {
+    "base": {"installed": "offset", "carton_width": 0.333, "swap_studs": false},
+    "alt_divider": {"installed": "center", "carton_width": 0.333, "swap_studs": false},
+    "wide_carton": {"installed": "offset", "carton_width": 0.430, "swap_studs": false},
+    "swap_studs": {"installed": "center", "carton_width": 0.333, "swap_studs": true}
+  },
+  "neighbor_x": 2.92
+}

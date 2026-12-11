@@ -1,0 +1,7 @@
+# Market shelter review
+
+A single level orthographic elevation taken behind the decorative front records the actual roof profile from eave to eave. The rack elevation shares the eave-post span and the knee rail. Single- and double-band post markings register the horizontal scale to the floor plan. The elevated frontage photo remains a supplementary view. The sufficient subset uses displayed positions 1, 3 and 4.
+
+The source intervals use four native pixels per mark. The public level and square-on projection makes the rail height comparable across depths. The bounds require no camera pitch estimate or roof-to-rail depth offset. The exact bay and rack dimensions leave 259 mm nominal clearance for amber and 183.5 mm nominal obstruction at the blue rack's right edge. The intervals leave at least 69.017 mm for amber and 45.578 mm for the closest rejected option. With five pixels per mark, all four option verdicts still separate in the base and twin.
+
+The roof mesh runs across the parking depth. The verified frame, rail and ordinary scenery lie outside the proposed footprints. Lean checks the full top across both affine roof planes. Withholding the roof section, rack heights or floor plan admits the respective answer A, D or A in the rendered omission controls. Retained views preserve their geometric marks. Lighting changes can alter the shade of the floor in the alternate roof state. Frozen review (`work_dirs/runs/benchmark-100/source-validity-fix/082/visual-minimum.json`)

@@ -1,0 +1,9 @@
+# Gravity test stand · Prototype review
+
+The CPU perspective proxy isolated all four evidence factors. Each omission changed the nominal C answer and preserved all retained proxy RGBs byte for byte after image decoding. Reversing the incline was chosen for the photographed twin because it holds the hidden entry lane fixed and changes the downhill outcome.
+
+The greybox review moved both upper compositions to include the keyed frame and crop the deck below the docking frame. The final native Blender renders use CPU Cycles. A separate stage adds small props by the service bench and the side wall. The recipe checks sight rays to both fixed dock rails, the open sleeve rim, the cap, the yellow handle, both continuous guide edges, all four separated chute mouths, all four discharge rims and all four cup plaques. The closed feeder occludes the red sleeve. Camera and RGB inspection preserves the distinction between the far and near chutes in both end banks.
+
+Ray and pixel audits use separate renderer receipts and hand-reviewed native RGB marks. The brightest surviving retained-control differences are in the receiver view when the guide incline flips. The continuous guide stays above the image frame and the shape and position of every receiver and outlet stay fixed. Indirect illumination changes under the guide, with a mean absolute change of 1.45 per channel out of 255. The full-resolution pixel audit is kept privately with the rendered controls. These retained images have photometric variation. The rendered matches rely on geometric cue sufficiency under ordinary lighting uncertainty.
+
+Lean checked the exact base and reverse-incline worlds, all option verdicts in each world, source consistency and sufficiency, and the physically feasible alternate worlds. Source sufficiency is conditional on the reviewed image relations and the public gravity and attachment premises. Independent source review and freeze remain release gates.

@@ -1,0 +1,51 @@
+{
+  "full_manifest_sha256": "516dfc3be33a9e917076076b7593312142a1d62868c4481224c364c0c261b10d",
+  "core_manifest_sha256": "ae5ec8a85733a245537a1ac2f7cd63e348ac11024cbbc91bb6fc1514bd0a8d07",
+  "answer": "B",
+  "controls": {
+    "01": {
+      "name": "longer_forward_stop",
+      "answer": "ABC",
+      "different_pixels": {
+        "01": 32045,
+        "02": 0,
+        "03": 0,
+        "04": 0,
+        "05": 0
+      }
+    },
+    "02": {
+      "name": "different_initial_red_phase_A",
+      "answer": "AB",
+      "different_pixels": {
+        "01": 0,
+        "02": 6275,
+        "03": 0,
+        "04": 0,
+        "05": 0
+      }
+    },
+    "03": {
+      "name": "different_initial_red_phase_C",
+      "answer": "BC",
+      "different_pixels": {
+        "01": 0,
+        "02": 0,
+        "03": 6417,
+        "04": 0,
+        "05": 0
+      }
+    },
+    "04": {
+      "name": "direction_preserving_drive",
+      "answer": "C",
+      "different_pixels": {
+        "01": 0,
+        "02": 0,
+        "03": 0,
+        "04": 10976,
+        "05": 0
+      }
+    }
+  }
+}

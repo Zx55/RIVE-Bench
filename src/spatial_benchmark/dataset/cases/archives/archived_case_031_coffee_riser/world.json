@@ -1,0 +1,21 @@
+{
+  "riser": {
+    "outer": [-0.59, 0.59, -0.32, 0.32],
+    "feet": [[-0.482, -0.238], [0.482, -0.238], [-0.482, 0.238], [0.335, 0.238]],
+    "foot_radius": 0.052,
+    "cutout": [0.10, 0.40, -0.080, 0.188]
+  },
+  "seat_center": [-0.06, -0.08],
+  "nearby_fixture": {"center": [2.33, -0.08], "degrees": 180},
+  "caps": {
+    "A": {"color": "ochre", "center": [0.365, 0.061], "radius": 0.073},
+    "B": {"color": "blue", "center": [-0.225, -0.064], "radius": 0.050},
+    "C": {"color": "plum", "center": [-0.300, 0.149], "radius": 0.056},
+    "D": {"color": "green", "center": [0.225, 0.064], "radius": 0.050}
+  },
+  "worlds": {
+    "base": {"imprint_degrees": 0, "panel_degrees": 0},
+    "turned_marks": {"imprint_degrees": 180, "panel_degrees": 0},
+    "opposite_cutout": {"imprint_degrees": 0, "panel_degrees": 180}
+  }
+}

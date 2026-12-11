@@ -1,0 +1,5 @@
+# Tangent floor rail
+
+**Stem.** Which table placements leave the complete circular floor rail clear of the whole tabletop footprint? Select all that apply. **Options.** Table A through Table D.
+
+Start (0,0), initially horizontal tangent and socket (4,4) fix center (0,4) and radius 4. A physically plausible vertical starter gives (4,0). Footprints A [−1,0]×[3,5], B [3,6]×[3,5], C [−7,−6]×[5,6], D [1,3]×[6,8]. A is wholly interior and C wholly exterior. For B the nearest radius is 3, and the farthest is √37. D spans radii √5 through 5. Both cross with at least one unit reserved either side. Specify the rail band as radius 4 ± 0.25. All center points clear the band, even B at r=4.5. Vertical starter yields ACD with the same band. A plan of the socket and tabletop footprints hides the guide exit under its square cover, while a keyed fitted-sector detail identifies the tangent. A parked vertical starter appears in a supplementary view. Lean derives center and uses exact squared min/max distance from rectangle to center, including the 0.25-unit band.

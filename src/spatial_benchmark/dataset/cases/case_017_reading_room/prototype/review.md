@@ -1,0 +1,7 @@
+# Reading-room native review
+
+The four independent roles recover the local target, destination, final heading, and floor panels. In the approved final Blender photographs, the silver screw heads rest on supported cleats. Each dark front strap and both rear hinges remain distinct after resizing. The room retains physically separate runners and a four-anchor floor frame.
+
+The same world JSON binds the exact placements, native camera and coverage checks, original RGB observations, and every conditional option verdict. The cleared intermediate pose turn stays more than 140 mm from both relevant structural limits. A clearance of 38 mm leaves room for the clipped toy with the opaque lid shut. The transfer camera excludes the entire enclosed volume of each pre-existing panel by more than 16 px; the parked overhead camera's four panels sit at least 75 mm within the relevant closed chest's outline. Each covering relation has first-hit checks. These scene checks and the gathered native pixels remain private.
+
+The final RGB chart places the toy in D with a conservative 169 mm margin at ±2 px mark uncertainty. The projected target interval remains at least 128.5 mm inside D at ±3 px. Each recorded matched omission admits a distinct geometric outcome. The twelve retained RGB pairs differ by at most one channel level. The source result is conditional on the signed attachment model, the visually identified floor chart, and the measured intervals.

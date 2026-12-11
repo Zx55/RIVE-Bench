@@ -1,0 +1,5 @@
+# 205 · Three trip flags with lost motion
+
+**Question.** In which setups does the red flag trip after blue but before amber? **Choices.** Setup A through D.
+
+The working sliding drive sets a common handle position. The red rack stays stationary over a visibly measurable dead stroke g, then advances twice as far per handle pitch as the two direct racks. Blue trips at handle position 4, amber at 8.5. Red trigger gaps r for A–D are 2, 8, 10, 12 after engagement, giving event times g+r/2. At g=2, key **BCD**. At g=5, key **A**. The naive equal-ratio calculation admits none in base, and ignoring the dead stroke admits C/D while failing B at the blue event. Use a two-pitches-per-handle-unit scale to make the smallest decisive difference one native tick. The drive direction and locked tooth counts are shown in the installed linkage, the flag spacing in a mounted fixture chart, and backlash by the asymmetric end stops on the fitted return member. A similar bench rack lacks the keyed shoulder. Lean compares exact doubled times. Types event_timing. Reasoning continuous_motion, event_windows, coupled_motion.

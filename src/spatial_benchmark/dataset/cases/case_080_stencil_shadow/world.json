@@ -1,0 +1,26 @@
+{
+  "lamp_height": 2.4,
+  "lit_socket_x": -0.50,
+  "empty_socket_x": 0.94,
+  "emitter_radius": 0.008,
+  "square_half_side": 0.072,
+  "guides": {
+    "brick": {"x": -0.98, "color": "ad715b"},
+    "cream": {"x": -0.21, "color": "d1b991"},
+    "blue": {"x": 0.61, "color": "667f8d"}
+  },
+  "guide_y": 0.57,
+  "samples": {
+    "A": {"name": "green", "center": [-0.443, -0.060], "color": "7f9c76"},
+    "B": {"name": "ochre", "center": [-0.197, 0.000], "color": "c1a569"},
+    "C": {"name": "rust", "center": [-0.737, -0.033], "color": "ac735e"},
+    "D": {"name": "plum", "center": [-0.470, 0.235], "color": "896b89"}
+  },
+  "worlds": {
+    "base": {"disc_x": 0.0, "radius": 0.18, "height": 0.80, "swap_samples": false},
+    "low_disc": {"disc_x": 0.0, "radius": 0.18, "height": 0.48, "swap_samples": false},
+    "smaller_disc": {"disc_x": -0.0588235294117647, "radius": 0.1588235294117647, "height": 0.9882352941176471, "swap_samples": false},
+    "swapped_samples": {"disc_x": 0.0, "radius": 0.18, "height": 0.80, "swap_samples": true}
+  },
+  "spare": {"center": [0.09, 1.63], "radius": 0.1588235294117647, "height": 0.96}
+}

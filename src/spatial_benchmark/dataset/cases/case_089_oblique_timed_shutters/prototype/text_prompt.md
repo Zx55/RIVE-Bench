@@ -1,0 +1,7 @@
+# Oblique beams and two moving shutters
+
+**Revised question.** The shutters move steadily between the pictured test instants and keep moving until the common stop. Which marked centers lie on an unblocked straight ray from the red lamp at some time before the stop? Select all that apply. One or more may be correct.
+
+**Revision vs the previous prototype.** Now the rays fan outward from the same lamp. The floor frame shows the lamp at (0,0), slides at x=2 and 4, detector station x=6 and four targets with y [.55,1.65,2.1,3.3]. So each candidate crosses the two masks at one-third and two-thirds of its detector y, respectively. Both aperture charts are filmed at the same two instants beside matching time/stage keys. Mask I begins with open y=[−1.4,−.5] and advances one per interval. Mask II begins with y=[2.3,4.0] and moves backward one per interval. The teal carriage's visible common stop is reached at t=1.45. The proof considers t between 0 and that time.
+
+**Causal controls.** A moves through both apertures at different times, which makes it fail even without the hard stop. B and C have a stable overlap before the stop. D has simultaneous overlap, but starts only at t=1.6 and is rejected solely by the stop. Treating rays as parallel at detector coordinates predicts an empty set instead. The bench log's spare testing slot has a dark key instead of the brass production key. Use square-on aperture views at the witness instants, plus an inclined aisle survey for the physical gates and a closeup of the hard stop.

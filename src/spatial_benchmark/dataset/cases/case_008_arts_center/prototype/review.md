@@ -1,0 +1,13 @@
+# Stage review
+
+The local software prototype established that both branch flights could be read in one view and that handed edge tiles on the otherwise matching plaques identify the return passage. It also established a useful height separation for the independent facade surveys. The case uses a continuous measured masonry datum between the terrace and both window wings. Both outward doors have the same finish and surrounding hardware. The final scenes add complete stairs and landings, three continuous level connectors, guard trim and a masonry facade with physical projecting canopies, matching doors, and letter plaques.
+
+In the first native rendering the narrow terrace-floor approach protruded beyond the facade. The selected geometry sets that portion behind the masonry. The surveyed exit doors are closed. Independent open-door rays check passage continuity in each complete modeled building. All three exterior cameras have disjoint feature fields. The renderer isolates the survey illumination from the building solids behind the wall and from feature groups wholly outside that camera's field. The opaque facade and the declared camera frames define the visibility of the solver images. Indoor lamps match each hall frame, and the visual threshold and ray witnesses retain the building geometry.
+
+The final split-gallery sensor narrows the horizontal field by 65 pixels at each side while preserving pixel scale, all tread ends, both panels and adjacent doors. Every original and control uses this same field in that role. The aperture change removes distal portal edge remnants from the retained comparisons.
+
+The two landing plaques share the centered disc and stripe. Their longer edge tiles lie on opposite sides, so the return view identifies the right upper landing for the primary route. The matched Image 3 completion selects the left upper landing. The ten-rise approach, fourteen-rise right branch, and ten-rise return reach exterior course 34. The lower branch reaches course 28 instead.
+
+The four original-derived sill decisions stay fixed at ±3 px. The smallest margin is 323.97 mm at the reached terrace. Applying the same readings to the lower terrace gives D with a minimum margin of 116.60 mm, while the verified higher terrace gives BC. Three assumed ten-rise flights finish at an unobserved course. Rounding to the closer terrace would choose the lower one.
+
+Each of the six omitted roles has a separately rendered completion with a different checked answer. Twenty-six of thirty retained image pairs match exactly. The remaining pairs preserve the measured cue boxes within the checked RGB and drift limits. Both complete primary and alternate routes have four conditional source option theorems.

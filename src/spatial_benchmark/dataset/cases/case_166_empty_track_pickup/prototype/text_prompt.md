@@ -1,0 +1,9 @@
+# Empty Track Pickup
+
+**Stem.** Which tray is directly under the parked pickup? Select all that apply. **Options.** Tray A, B, C, D.
+
+**Source plan.** (1) Tray row marked A–D at signed rail positions −6, −2, 2, 6 with a shared center key and no direct view of the pickup. (2) A rear trough photo sees the positive offset of a cable hanger crossing a pair of shim-identical pulley openings. Near/far depth is occluded by the shields, so either branch at unsigned rail magnitudes 2 or 6 can terminate at the observed hanger. (3) Registered side crop shows the keyed anchor with one square and one round adjacent contact, which maps the cable-side positive coordinate to the installed positive tray coordinate. The crop sees only the keyed anchor. (4) Front shutter crop admits a clear view into the two outer stop pockets and shows neither occupied. This operation is a negative observation of the actual endpoints, not a clue that every stop is open. The actual pickup and center two positions stay behind the opaque rail skirt. Extra duplicated pulley photo shows a tensioning hanger on a separate support with its visible unused latch stowed.
+
+**Verification.** Actual cable observation admits C or D and the two empty windows leave C. Counterworld D is realizable with the pickup parked at the positive outer branch and the same visible hanger location. The two possible physical cable terminations share a projection and differ behind its opaque rail shield. D only changes an occupancy observation inside the omitted shutter crop. With that crop intact and signed anchor omitted, the mirror-keyed installation moves the same relative branch assembly to B, leaving both photographed exterior pockets empty. Verify discrete projection matches and branch-polarity constraints before the direct tray test. If the simulated front or side photographs reveal the pickup or branch depth, revise the framing.
+
+The draft option labels map to the final display as `ABDC`.

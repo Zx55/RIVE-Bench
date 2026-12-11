@@ -1,0 +1,240 @@
+{
+  "units": "mm",
+  "local_arrow": [
+    [
+      -101,
+      0
+    ],
+    [
+      171,
+      0
+    ]
+  ],
+  "plate_half_width": 240,
+  "recess_half_width": 249,
+  "ear_tip": 306,
+  "ear_half_width": 44,
+  "pocket_tip": 317,
+  "pocket_half_width": 54,
+  "hole_radius": 43,
+  "post_radius": 22,
+  "marker_radius": 110,
+  "colors": {
+    "A": "Green",
+    "B": "Blue",
+    "C": "Amber",
+    "D": "Red"
+  },
+  "fit": "Centered quarter turns fixed by square recess. Both ears fit in pockets and the post enters one hole.",
+  "projection": "Horizontal floor plane. Ray starts at the seated tile center and follows the face arrow.",
+  "worlds": {
+    "base": {
+      "tile_axis": "ew",
+      "holes": [
+        [
+          -145,
+          145
+        ],
+        [
+          145,
+          145
+        ]
+      ],
+      "pocket_axis": "ns",
+      "post": [
+        145,
+        145
+      ],
+      "markers": [
+        [
+          0,
+          760
+        ],
+        [
+          760,
+          0
+        ],
+        [
+          -760,
+          0
+        ],
+        [
+          0,
+          -760
+        ]
+      ],
+      "answer": "D",
+      "quarter_turn": 3,
+      "ear_placements": [
+        1,
+        3
+      ],
+      "post_placements": [
+        0,
+        3
+      ],
+      "verdicts": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": true
+      }
+    },
+    "omit-1": {
+      "tile_axis": "ns",
+      "holes": [
+        [
+          -145,
+          145
+        ],
+        [
+          145,
+          145
+        ]
+      ],
+      "pocket_axis": "ns",
+      "post": [
+        145,
+        145
+      ],
+      "markers": [
+        [
+          0,
+          760
+        ],
+        [
+          760,
+          0
+        ],
+        [
+          -760,
+          0
+        ],
+        [
+          0,
+          -760
+        ]
+      ],
+      "answer": "B",
+      "quarter_turn": 0,
+      "ear_placements": [
+        0,
+        2
+      ],
+      "post_placements": [
+        0,
+        3
+      ],
+      "verdicts": {
+        "A": false,
+        "B": true,
+        "C": false,
+        "D": false
+      }
+    },
+    "omit-2": {
+      "tile_axis": "ew",
+      "holes": [
+        [
+          -145,
+          145
+        ],
+        [
+          145,
+          145
+        ]
+      ],
+      "pocket_axis": "ew",
+      "post": [
+        145,
+        145
+      ],
+      "markers": [
+        [
+          0,
+          760
+        ],
+        [
+          760,
+          0
+        ],
+        [
+          -760,
+          0
+        ],
+        [
+          0,
+          -760
+        ]
+      ],
+      "answer": "B",
+      "quarter_turn": 0,
+      "ear_placements": [
+        0,
+        2
+      ],
+      "post_placements": [
+        0,
+        3
+      ],
+      "verdicts": {
+        "A": false,
+        "B": true,
+        "C": false,
+        "D": false
+      }
+    },
+    "omit-3": {
+      "tile_axis": "ew",
+      "holes": [
+        [
+          -145,
+          145
+        ],
+        [
+          145,
+          145
+        ]
+      ],
+      "pocket_axis": "ns",
+      "post": [
+        145,
+        145
+      ],
+      "markers": [
+        [
+          0,
+          -760
+        ],
+        [
+          760,
+          0
+        ],
+        [
+          -760,
+          0
+        ],
+        [
+          0,
+          760
+        ]
+      ],
+      "answer": "A",
+      "quarter_turn": 3,
+      "ear_placements": [
+        1,
+        3
+      ],
+      "post_placements": [
+        0,
+        3
+      ],
+      "verdicts": {
+        "A": true,
+        "B": false,
+        "C": false,
+        "D": false
+      }
+    }
+  }
+}

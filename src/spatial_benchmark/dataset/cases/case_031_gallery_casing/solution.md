@@ -1,0 +1,9 @@
+# Gallery casing survey
+
+**Socket C** is closest in horizontal plan. Choose the green end as zero and use the visible tile grid as the common unit. Image 1 spans 28 tiles from green to blue. The inner wall in Image 2 sits about five tiles inward from green. Image 3 is turned around and puts the other inner wall about eleven tiles inward from blue. Its position in the first chart is therefore 17 tiles from green. The rectangular hidden core spans about twelve tiles, from five to seventeen, with center at eleven tiles.
+
+In Image 4, transfer that lengthwise coordinate from the green stop and carry the brass centerline straight along the casing. Measure each socket's displacement from that hidden point along both floor axes. B is the closest longitudinally and much farther into the aisle. The midpoint of the closed outer casing would be at fourteen tiles and gives D. At the recovered point C is closest in plan.
+
+Under the reviewed ±2 px grout and ±3 px feature boxes, the green and blue recess ranges are 4.810–5.127 and 10.810–11.122 tiles. The far stop is 27.679–28.320 tiles from green. The core center x range is 10.6835–11.3185 tiles and the transverse center lies 1.856–2.120 tiles inside the casing along its width. C's squared distance has an upper bound of 16.634 tile². The lowest lower bound among A, B and D is 17.1675 tile², leaving a 0.534252 tile² conservative separation. The exact world has about 0.31 m of plan-distance difference between the best two sockets.
+
+The single-scene Lean proof uses outward-snapped millitile coordinate bands with doubled centers and quadrupled squared distances. It verifies the hidden center, valid world, and each option over all admissible chart coordinates. The source theorem uses the visible marks and the question's public continuity and alignment premises.

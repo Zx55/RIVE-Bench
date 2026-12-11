@@ -1,0 +1,7 @@
+# Watering-wand inspection solution
+
+**C.** Images 1 and 2 give the signed horizontal and vertical offsets of the same violet ceramic clasp from the two physical central crosses. Images 3 and 4 place both cameras and reflecting planes in the common metre grid. Use each amber foot as the lens's horizontal position and recover its signed forward direction from the blue inlay. Reflect the ray across the surveyed vertical mirror to reverse its normal component. The two reflected rays converge at the clasp, with plan coordinates near (4, 5) m and height near 1.90 m. Both vertical image offsets contribute independent height checks against the same tiled-floor zero.
+
+The gauge in Image 5 allows about 1.65 m. For each eye, use its visible X and Z position and its printed Y row to compare squared spatial distance with the squared tether length. The four modeled distances are approximately 2.261 m, 2.145 m, 1.031 m and 2.294 m. Only C is within reach. B is close in plan and fails due to its height.
+
+The formal source comparison encloses the plan-position intersection from four outward-rounded linear inequalities, enforces the independently measured elevation rays, and checks the four squared distance comparisons with the visible eye and gauge bounds. Each intended mirror is the first surface in an evaluated nine-ray witness, and both individual matte covers remove the violet return. The physical mesh check clears all four full straight tether paths outside their own two attachment endpoints.

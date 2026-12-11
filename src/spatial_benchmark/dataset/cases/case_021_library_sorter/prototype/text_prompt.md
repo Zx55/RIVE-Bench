@@ -1,0 +1,7 @@
+# Library sorter service slot
+
+An opaque library-return sorter has three permitted test-carriage stops. A brass cap on the lid and a matching inner witness backplate carry one, two, or three cuts for each stop. The same dark service slot is photographed from opposite sides, allowing each photo to inspect one end stop. The carriage is parked at the offset middle stop and stays fixed. Its turquoise tab would appear clearly in front of the corresponding witness plate if parked at either exposed stop. The separate rear view shows four receiving mouths through a low service opening. A short vertical test drop reaches a single mouth. Colored panels on the rear-facing lips identify the mouths.
+
+Release four ordered camera roles: lid and stop locations, one-cut aperture, three-cut aperture, and receiving shelf seen from behind. A single brass band and paired pale bands identify the same cabinet ends on both faces. The rear image reverses the source x axis. Mismatching the ends assigns the remaining stop to the wrong color. A hidden center-position control remains allowed if the lid is withheld. Other counterworlds make one negative view positive or exchange two rear tray face colors. Keep all views that directly expose the middle carriage out of the source pool.
+
+The named worlds and fixture dimensions live in the typed layout. Only the question, options and frozen RGBs belong to a primary export. The prototype camera diagrams, author annotations and test renders remain private.

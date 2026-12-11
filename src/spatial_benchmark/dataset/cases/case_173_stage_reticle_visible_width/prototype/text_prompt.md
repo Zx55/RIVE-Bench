@@ -1,0 +1,7 @@
+# Stage reticle visible width
+
+**Stem.** In which setups is the banner's total visible width greater than the reticle from the booth mark? Add together the widths of separated visible parts. Select all that apply. **Options.** Banner/setup A through D.
+
+Use four alternative banner carriers on one stage with the same booth apparatus. Perspective projects from the eye (0,0) onto depth y=10. Banners at depths 8, 10, 12, 10 have projected intervals [−7,7], [−6,4], [−10,3], [−9,9]. Side window admits [−8,8], interior panel blocks [−2,2], reticle spans 7.5 projected units. Actual visible widths 10, 6, 7, 12. B's endpoints clear both obstructions, yet the four-unit internal gap changes its answer. Without the near window C has width 9. Mounting the panel at the spare cradle changes its projection to [2,6] and promotes B and C. The carrier geometry and empty-pair cradle survey are unchanged.
+
+Capture orthographic stage x/depth view, booth window and separate reticle scale, and a latch-side image of the suspended panel. A panel parked on the spare cradle is a supplementary camera in the same world if modeled as a separate matching panel with a disengaged latch. Show four alternatives on individually labelled trays or stage lanes against the same camera/reticle datum. Lean uses exact projected bounds, finite clip and subtraction of the overlapped blocker, and checks both truth and endpoint-only counterexample.

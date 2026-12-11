@@ -1,0 +1,7 @@
+# Scanner gallery source review
+
+The direction marks and emitter origin use a common frame in both scanner projections. The opaque screen has a measured finite plate section. Its two lock seats are identical except for transverse offset. An independently photographed installed clamp identifies the far seat in the public world. Ignoring the fitted screen gives ACD. Treating the screen as full height in the near-seat control would also remove A, whose ray is below the actual panel. B's plan direction lies inside the aperture and its sightline clears the screen. Its reconstructed vertical direction takes it outside the cone, so a plan-only angular test wrongly gives ABD.
+
+The sufficient originals are native views 1–4 and 6–7. Native view 5, placed first, shows an unrelated optical head in a trolley's round saddle. It differs from the installed square emitter housing. Pair the installed plan and elevation, then pair each labeled reflector in the two target registers. Decode the finite shield outline from its section and bind it to the lock's plane and transverse position.
+
+Lean checks all four option statements for both states. The independent raster audit includes a three-pixel uncertainty per fiducial and the 0.15-unit half-thickness of the drawn screen. The nearest angular margin is 1.312 degrees and the smallest screen margin is 0.3159 units. B stays at least 4.678 degrees outside the full cone. The bound holds without rounding the cone or screen edges to the nearest tick.

@@ -1,0 +1,269 @@
+{
+  "inputs_sha256": "9540cb745e13bdc12420a6034f8bc1166c6e10c57098cba57ed4c0186548e50b",
+  "method": "Manual RGB marks bound the bin rim, front legs, underside and stop on the pinned originals. Pixel lengths in the horizontal side profile use one scale; front views use the visible square grout grid.",
+  "assumptions": [
+    "The first two photographs use centered pinhole cameras with square pixels. The floor grid has a common square spacing and the bin lid axes follow it.",
+    "The workbench legs are plumb. The rounded rim, paired vertical contacts, floor-grid fit and edge placement use conservative size-band allowances, in tiles.",
+    "The side camera looks horizontally across the bench, perpendicular to the bin depth and bench side. The two horizontal spans therefore share the vertical scale of the visible floor-to-underside leg; three-pixel endpoint bands include rounding, grout contact and antialiasing.",
+    "The front edge of the workbench is the front limit. The orange stop spans the bay as stated in the question, and its front face limits usable depth. The control changes only stop depth."
+  ],
+  "views": {
+    "bin": {
+      "index": 1,
+      "grout_lines": [
+        [
+          [
+            116.795,
+            329.285,
+            260.205,
+            431.715
+          ],
+          [
+            20.167,
+            60.73,
+            252.307,
+            204.505
+          ],
+          [
+            186.619,
+            -1.133,
+            369.621,
+            98.864
+          ],
+          [
+            475.111,
+            9.772,
+            913.874,
+            224.258
+          ]
+        ],
+        [
+          [
+            124.94,
+            125.925,
+            245.081,
+            30.101
+          ],
+          [
+            29.817,
+            407.902,
+            465.339,
+            10.271
+          ],
+          [
+            104.223,
+            603.211,
+            256.716,
+            440.732
+          ],
+          [
+            751.356,
+            144.283,
+            824.631,
+            50.707
+          ],
+          [
+            743.757,
+            502.229,
+            914.869,
+            228.919
+          ]
+        ]
+      ]
+    },
+    "stop": {
+      "index": 2,
+      "grout_lines": [
+        [
+          [
+            25,
+            147,
+            933,
+            217
+          ],
+          [
+            25,
+            276,
+            933,
+            351
+          ],
+          [
+            25,
+            424,
+            933,
+            504
+          ],
+          [
+            25,
+            594,
+            545,
+            644
+          ]
+        ],
+        [
+          [
+            127,
+            510,
+            98,
+            630
+          ],
+          [
+            298,
+            510,
+            277,
+            630
+          ],
+          [
+            468,
+            510,
+            457,
+            630
+          ],
+          [
+            639,
+            510,
+            636,
+            630
+          ],
+          [
+            809,
+            510,
+            816,
+            630
+          ]
+        ]
+      ]
+    }
+  },
+  "box": {
+    "rim": [
+      [
+        237,
+        319
+      ],
+      [
+        481,
+        482
+      ],
+      [
+        713,
+        185
+      ],
+      [
+        489,
+        70
+      ]
+    ],
+    "verticals": [
+      [
+        [
+          286,
+          435
+        ],
+        [
+          240,
+          321
+        ]
+      ],
+      [
+        [
+          477,
+          563
+        ],
+        [
+          480,
+          477
+        ]
+      ],
+      [
+        [
+          667,
+          324
+        ],
+        [
+          709,
+          187
+        ]
+      ]
+    ],
+    "vertical_allowance": 0.095,
+    "rim_allowances": [
+      0.09,
+      0.09
+    ],
+    "depth_axis": 0,
+    "depth_pixel_radius": 3,
+    "depth_systematic_allowance": 0.06
+  },
+  "bay": {
+    "verticals": [
+      [
+        [
+          259,
+          442
+        ],
+        [
+          172,
+          331
+        ]
+      ],
+      [
+        [
+          692,
+          480
+        ],
+        [
+          777,
+          380
+        ]
+      ]
+    ],
+    "front_feet": [
+      [
+        259,
+        442
+      ],
+      [
+        692,
+        480
+      ]
+    ],
+    "combined_leg_half_width": 0.0,
+    "vertical_allowance": 0.19,
+    "width_allowance": 0.1
+  },
+  "side_depth": {
+    "index": 5,
+    "edge_radius_px": 3,
+    "marks": {
+      "base": {
+        "bin_depth_x": [
+          59,
+          271
+        ],
+        "bay_depth_x": [
+          436,
+          833
+        ],
+        "leg_height_y": [
+          200,
+          404
+        ]
+      },
+      "twin": {
+        "bin_depth_x": [
+          59,
+          271
+        ],
+        "bay_depth_x": [
+          436,
+          543
+        ],
+        "leg_height_y": [
+          200,
+          404
+        ]
+      }
+    }
+  }
+}

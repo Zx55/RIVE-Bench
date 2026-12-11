@@ -1,0 +1,38 @@
+{
+  "package": "case_053_shrink_print",
+  "units": "millimetres",
+  "material_u": [4, 3],
+  "material_v": [-3, 4],
+  "anchor": [0, 0],
+  "factors": [0.60, 0.81],
+  "coupon_gauge_before": 500,
+  "dots": {
+    "A": [-536, -299, 101],
+    "B": [499, -282, 84],
+    "C": [-442, 304, 89],
+    "D": [477, 327, 111]
+  },
+  "plates": {
+    "A": {"center": [-322, -112], "normal": [3, -4], "half": [169, 138]},
+    "B": {"center": [311, -190], "normal": [20, -21], "half": [124, 161]},
+    "C": {"center": [-309, 289], "normal": [7, 24], "half": [160, 165]},
+    "D": {"center": [309, 196], "normal": [12, 5], "half": [139, 122]}
+  },
+  "uncertainty": {
+    "coupon_factor": 0.006,
+    "material_angle_deg": 0.75,
+    "print_center_mm": 3,
+    "radius_mm": 3,
+    "matched_origin_mm": 3,
+    "panel_center_mm": 4,
+    "panel_normal_deg": 0.60,
+    "panel_half_width_mm": 3
+  },
+  "controls": {
+    "omit_1": {"role": 1, "factor": [0, 0.79], "expected": "C"},
+    "omit_2": {"role": 2, "factor": [1, 0.67], "expected": "ABCD"},
+    "omit_3": {"role": 3, "dot": ["B", [404, -260, 67]], "expected": "ABCD"},
+    "omit_4": {"role": 4, "panel_center": ["A", [-275, -60]], "expected": "CD"},
+    "omit_5": {"role": 5, "panel_center": ["D", [395, 220]], "expected": "AC"}
+  }
+}
